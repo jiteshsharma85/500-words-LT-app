@@ -60,24 +60,7 @@ class ScreenshotsTest {
         assumeTrue(outDir != null)
         val app = ApplicationProvider.getApplicationContext<ZodziaiApp>()
 
-        // A learner who studied for the past 6 days.
-        val dayMs = 24 * 3600 * 1000L
-        var t = System.currentTimeMillis() - 6 * dayMs
-        val past = StudyEngine(app, clock = { t })
-        past.resetProgress()
-        repeat(6) {
-            val s = past.startSession(SessionRequest.Daily)
-            var n = 0
-            while (!s.isFinished()) {
-                val c = s.current()!!
-                s.answer(if (c.word.id % 7 == 0 && n++ % 3 != 0) Rating.AGAIN else if (c.word.id % 3 == 0) Rating.EASY else Rating.GOOD)
-                t += 20_000
-            }
-            s.finish()
-            t += dayMs - 10 * 60_000
-        }
-        // Swap the app's engine for one that loads the history just written, then rebuild the UI.
-        ZodziaiApp::class.java.getDeclaredField("study").apply { isAccessible = true }.set(app, StudyEngine(app))
+        seedLearnerHistory(app)
         scenario = ActivityScenario.launch(MainActivity::class.java)
         rule.waitForIdle()
 
@@ -97,4 +80,25 @@ class ScreenshotsTest {
         }
         shot("4_card_answer")
     }
+}
+
+/** Writes 6 days of realistic study history and swaps it into the app's engine. */
+internal fun seedLearnerHistory(app: ZodziaiApp) {
+    // A learner who studied for the past 6 days.
+    val dayMs = 24 * 3600 * 1000L
+    var t = System.currentTimeMillis() - 6 * dayMs
+    val past = StudyEngine(app, clock = { t })
+    past.resetProgress()
+    repeat(6) {
+        val s = past.startSession(SessionRequest.Daily)
+        var n = 0
+        while (!s.isFinished()) {
+            val c = s.current()!!
+            s.answer(if (c.word.id % 7 == 0 && n++ % 3 != 0) Rating.AGAIN else if (c.word.id % 3 == 0) Rating.EASY else Rating.GOOD)
+            t += 20_000
+        }
+        s.finish()
+        t += dayMs - 10 * 60_000
+    }
+    ZodziaiApp::class.java.getDeclaredField("study").apply { isAccessible = true }.set(app, StudyEngine(app))
 }
