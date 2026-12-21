@@ -30,3 +30,6 @@ Word frequency ranking from [hermitdave/FrequencyWords](https://github.com/hermi
 
 ## Support
 If the app helps you, you can [buy me a coffee](https://www.buymeacoffee.com/jitesh.sharma) ☕
+
+## License
+[MIT](LICENSE) © 2026 Jitesh Sharma
