@@ -1,6 +1,6 @@
 // Cloudflare deploy settings: serves the static landing page in website/.
 {
-  "name": "500-words",
+  "name": "500-words-lt-app",
   "compatibility_date": "2026-12-01",
   "assets": {
     "directory": "./website"
