@@ -3781,6 +3781,26 @@
    "order": 188
   },
   {
+   "id": 201,
+   "lt": "visa",
+   "en": "all / whole (feminine)",
+   "exampleEn": "My whole family is here.",
+   "hi": "सारी / पूरी",
+   "pa": "ਸਾਰੀ / ਪੂਰੀ (saari / poori)",
+   "say": "विसा | vi-SA",
+   "anchor": "visa ~ Sanskrit विश्व (vishva, the whole world) — vishva-vidyalaya teaches ALL subjects.",
+   "root": "Sanskrit विश्व (viśva, all, whole) — true cognate",
+   "phraseLt": "Visa šeima čia.",
+   "phraseEn": "The whole family is here.",
+   "grammar": "visas (all, whole) — feminine form",
+   "type": "pronoun",
+   "priority": "Core",
+   "day": 8,
+   "rank": 201,
+   "tip": "Visa šeima = the whole family; visa tai = all that. But 'all day' = visą dieną.",
+   "order": 189
+  },
+  {
    "id": 178,
    "lt": "tačiau",
    "en": "however / but",
@@ -3798,7 +3818,7 @@
    "day": 8,
    "rank": 178,
    "tip": "More bookish than bet; common in emails and news.",
-   "order": 189
+   "order": 190
   },
   {
    "id": 179,
@@ -3818,7 +3838,7 @@
    "day": 8,
    "rank": 179,
    "tip": "joms = to them (all female).",
-   "order": 190
+   "order": 191
   },
   {
    "id": 182,
@@ -3838,7 +3858,7 @@
    "day": 8,
    "rank": 182,
    "tip": "su ja = with her; su jais = with them.",
-   "order": 191
+   "order": 192
   },
   {
    "id": 184,
@@ -3858,7 +3878,7 @@
    "day": 8,
    "rank": 184,
    "tip": "pa- often marks a finished action: daryti (do) → padaryti (get done).",
-   "order": 192
+   "order": 193
   },
   {
    "id": 185,
@@ -3878,7 +3898,7 @@
    "day": 8,
    "rank": 185,
    "tip": "visi = everyone (subject): Visi čia = Everyone is here.",
-   "order": 193
+   "order": 194
   },
   {
    "id": 193,
@@ -3898,7 +3918,7 @@
    "day": 8,
    "rank": 193,
    "tip": "",
-   "order": 194
+   "order": 195
   },
   {
    "id": 198,
@@ -3918,7 +3938,7 @@
    "day": 8,
    "rank": 198,
    "tip": "Use viena with feminine nouns: viena kava = one coffee.",
-   "order": 195
+   "order": 196
   },
   {
    "id": 199,
@@ -3938,7 +3958,7 @@
    "day": 8,
    "rank": 199,
    "tip": "",
-   "order": 196
+   "order": 197
   },
   {
    "id": 200,
@@ -3958,7 +3978,7 @@
    "day": 8,
    "rank": 200,
    "tip": "kitą savaitę = next week; kitą dieną = the next day.",
-   "order": 197
+   "order": 198
   },
   {
    "id": 190,
@@ -3978,26 +3998,6 @@
    "day": 8,
    "rank": 190,
    "tip": "Rude — fine to recognise in films, avoid at work.",
-   "order": 198
-  },
-  {
-   "id": 201,
-   "lt": "visa",
-   "en": "all / whole (feminine)",
-   "exampleEn": "My whole family is here.",
-   "hi": "सारी / पूरी",
-   "pa": "ਸਾਰੀ / ਪੂਰੀ (saari / poori)",
-   "say": "विसा | vi-SA",
-   "anchor": "visa ~ Sanskrit विश्व (vishva, the whole world) — vishva-vidyalaya teaches ALL subjects.",
-   "root": "Sanskrit विश्व (viśva, all, whole) — true cognate",
-   "phraseLt": "Visa šeima čia.",
-   "phraseEn": "The whole family is here.",
-   "grammar": "visas (all, whole) — feminine form",
-   "type": "pronoun",
-   "priority": "Core",
-   "day": 9,
-   "rank": 201,
-   "tip": "Visa šeima = the whole family; visa tai = all that. But 'all day' = visą dieną.",
    "order": 199
   },
   {
@@ -4341,6 +4341,26 @@
    "order": 216
   },
   {
+   "id": 226,
+   "lt": "norėjau",
+   "en": "I wanted",
+   "exampleEn": "I wanted to call you.",
+   "hi": "मैं चाहता था",
+   "pa": "ਮੈਂ ਚਾਹੁੰਦਾ ਸੀ (main chaunda si)",
+   "say": "नोरेयाउ | no-RAY-yow",
+   "anchor": "noriu (I want) + past -jau = norėjau. 'No-RAY-yow' — 'nahin re yaar, I wanted...'",
+   "root": "",
+   "phraseLt": "Norėjau paskambinti.",
+   "phraseEn": "I wanted to call.",
+   "grammar": "norėti (to want) — past: 'I wanted'",
+   "type": "verb",
+   "priority": "Core",
+   "day": 9,
+   "rank": 226,
+   "tip": "Norėjau paklausti... = I wanted to ask... (polite opener).",
+   "order": 217
+  },
+  {
    "id": 202,
    "lt": "kurie",
    "en": "which / who (plural, masculine)",
@@ -4358,7 +4378,7 @@
    "day": 9,
    "rank": 202,
    "tip": "kuris (m), kuri (f), kurie (m. plural), kurios (f. plural).",
-   "order": 217
+   "order": 218
   },
   {
    "id": 207,
@@ -4378,7 +4398,7 @@
    "day": 9,
    "rank": 207,
    "tip": "Goes with a negative verb: Nė vieno nemačiau = I didn't see a single one.",
-   "order": 218
+   "order": 219
   },
   {
    "id": 220,
@@ -4398,7 +4418,7 @@
    "day": 9,
    "rank": 220,
    "tip": "Bent jau = at least (stronger). Bent kartą = at least once.",
-   "order": 219
+   "order": 220
   },
   {
    "id": 221,
@@ -4418,7 +4438,27 @@
    "day": 9,
    "rank": 221,
    "tip": "Very common in speech; same as 'tikriausiai'.",
-   "order": 220
+   "order": 221
+  },
+  {
+   "id": 227,
+   "lt": "tikras",
+   "en": "real / true / sure",
+   "exampleEn": "This is a real diamond.",
+   "hi": "असली / सच्चा / पक्का",
+   "pa": "ਅਸਲੀ / ਪੱਕਾ (asli / pakka)",
+   "say": "तिक्रस | TIK-ras",
+   "anchor": "tikras — 'TIK' sounds like 'theek' — theek hai, it's real, pakka!",
+   "root": "",
+   "phraseLt": "Tai tikras draugas.",
+   "phraseEn": "That's a true friend.",
+   "grammar": "base form (feminine: tikra)",
+   "type": "adjective",
+   "priority": "Useful",
+   "day": 9,
+   "rank": 227,
+   "tip": "Ar tu tikras? = Are you sure? (to a man); tikra to a woman.",
+   "order": 222
   },
   {
    "id": 206,
@@ -4438,7 +4478,7 @@
    "day": 9,
    "rank": 206,
    "tip": "Very casual; fine with friends, rude with strangers.",
-   "order": 221
+   "order": 223
   },
   {
    "id": 210,
@@ -4458,27 +4498,7 @@
    "day": 9,
    "rank": 210,
    "tip": "Mild swear, like 'damn'. Po velnių = what the hell.",
-   "order": 222
-  },
-  {
-   "id": 226,
-   "lt": "norėjau",
-   "en": "I wanted",
-   "exampleEn": "I wanted to call you.",
-   "hi": "मैं चाहता था",
-   "pa": "ਮੈਂ ਚਾਹੁੰਦਾ ਸੀ (main chaunda si)",
-   "say": "नोरेयाउ | no-RAY-yow",
-   "anchor": "noriu (I want) + past -jau = norėjau. 'No-RAY-yow' — 'nahin re yaar, I wanted...'",
-   "root": "",
-   "phraseLt": "Norėjau paskambinti.",
-   "phraseEn": "I wanted to call.",
-   "grammar": "norėti (to want) — past: 'I wanted'",
-   "type": "verb",
-   "priority": "Core",
-   "day": 10,
-   "rank": 226,
-   "tip": "Norėjau paklausti... = I wanted to ask... (polite opener).",
-   "order": 223
+   "order": 224
   },
   {
    "id": 228,
@@ -4498,7 +4518,7 @@
    "day": 10,
    "rank": 228,
    "tip": "Uses the 'of' form for who wasn't there: Jo nebuvo (not 'jis nebuvo').",
-   "order": 224
+   "order": 225
   },
   {
    "id": 230,
@@ -4518,7 +4538,7 @@
    "day": 10,
    "rank": 230,
    "tip": "Laikas = time (period). For clock time ask 'Kiek valandų?'",
-   "order": 225
+   "order": 226
   },
   {
    "id": 231,
@@ -4538,7 +4558,7 @@
    "day": 10,
    "rank": 231,
    "tip": "Kur buvai? = Where have you been?",
-   "order": 226
+   "order": 227
   },
   {
    "id": 232,
@@ -4558,7 +4578,7 @@
    "day": 10,
    "rank": 232,
    "tip": "Supranti? at sentence end = 'you know?'",
-   "order": 227
+   "order": 228
   },
   {
    "id": 233,
@@ -4578,7 +4598,7 @@
    "day": 10,
    "rank": 233,
    "tip": "Politer than 'noriu' — use in cafés, shops, offices.",
-   "order": 228
+   "order": 229
   },
   {
    "id": 235,
@@ -4598,7 +4618,7 @@
    "day": 10,
    "rank": 235,
    "tip": "vyras = man AND husband: 'mano vyras' = my husband.",
-   "order": 229
+   "order": 230
   },
   {
    "id": 236,
@@ -4618,7 +4638,7 @@
    "day": 10,
    "rank": 236,
    "tip": "In speech 'tėtis' (dad) is more common; tėvai = parents.",
-   "order": 230
+   "order": 231
   },
   {
    "id": 237,
@@ -4638,7 +4658,7 @@
    "day": 10,
    "rank": 237,
    "tip": "Kas vyksta? = What's going on? / What's up?",
-   "order": 231
+   "order": 232
   },
   {
    "id": 240,
@@ -4658,7 +4678,7 @@
    "day": 10,
    "rank": 240,
    "tip": "Matai at the start = 'you see...'; Ar matai? = Do you see?",
-   "order": 232
+   "order": 233
   },
   {
    "id": 242,
@@ -4678,7 +4698,7 @@
    "day": 10,
    "rank": 242,
    "tip": "Nesuprantu = I don't understand. Gal galite lėčiau? = Could you speak slower?",
-   "order": 233
+   "order": 234
   },
   {
    "id": 243,
@@ -4698,7 +4718,7 @@
    "day": 10,
    "rank": 243,
    "tip": "Laba diena = polite hello; use with older people and in shops.",
-   "order": 234
+   "order": 235
   },
   {
    "id": 245,
@@ -4718,7 +4738,7 @@
    "day": 10,
    "rank": 245,
    "tip": "pažiūrėk = take a look (once); žiūrėk = look! / watch.",
-   "order": 235
+   "order": 236
   },
   {
    "id": 246,
@@ -4738,7 +4758,7 @@
    "day": 10,
    "rank": 246,
    "tip": "vardas = first name; pavardė = surname.",
-   "order": 236
+   "order": 237
   },
   {
    "id": 247,
@@ -4758,7 +4778,7 @@
    "day": 10,
    "rank": 247,
    "tip": "tie (masculine), tos (feminine).",
-   "order": 237
+   "order": 238
   },
   {
    "id": 248,
@@ -4778,7 +4798,7 @@
    "day": 10,
    "rank": 248,
    "tip": "Spoken short form of 'turime'; very common in speech.",
-   "order": 238
+   "order": 239
   },
   {
    "id": 249,
@@ -4798,27 +4818,27 @@
    "day": 10,
    "rank": 249,
    "tip": "po darbo = after work; darbo diena = working day.",
-   "order": 239
+   "order": 240
   },
   {
-   "id": 227,
-   "lt": "tikras",
-   "en": "real / true / sure",
-   "exampleEn": "This is a real diamond.",
-   "hi": "असली / सच्चा / पक्का",
-   "pa": "ਅਸਲੀ / ਪੱਕਾ (asli / pakka)",
-   "say": "तिक्रस | TIK-ras",
-   "anchor": "tikras — 'TIK' sounds like 'theek' — theek hai, it's real, pakka!",
+   "id": 251,
+   "lt": "žiūrėk",
+   "en": "look! / watch!",
+   "exampleEn": "Look, it's snowing!",
+   "hi": "देखो!",
+   "pa": "ਵੇਖ! (vekh!)",
+   "say": "झ़िऊरेक | zhiu-RAYK",
+   "anchor": "žiūrėk sounds like 'zhoo-RAYK' — ends like Hindi 'dekh re!'",
    "root": "",
-   "phraseLt": "Tai tikras draugas.",
-   "phraseEn": "That's a true friend.",
-   "grammar": "base form (feminine: tikra)",
-   "type": "adjective",
-   "priority": "Useful",
+   "phraseLt": "Žiūrėk, sninga!",
+   "phraseEn": "Look, it's snowing!",
+   "grammar": "žiūrėti (to look, watch) — command to one person",
+   "type": "verb",
+   "priority": "Core",
    "day": 10,
-   "rank": 227,
-   "tip": "Ar tu tikras? = Are you sure? (to a man); tikra to a woman.",
-   "order": 240
+   "rank": 251,
+   "tip": "Žiūrėk! also = 'look here' to get attention.",
+   "order": 241
   },
   {
    "id": 234,
@@ -4838,7 +4858,7 @@
    "day": 10,
    "rank": 234,
    "tip": "kurį for masculine things, kurią for feminine.",
-   "order": 241
+   "order": 242
   },
   {
    "id": 238,
@@ -4858,7 +4878,7 @@
    "day": 10,
    "rank": 238,
    "tip": "Also 'behind/after': Eik paskui mane = Follow me.",
-   "order": 242
+   "order": 243
   },
   {
    "id": 241,
@@ -4878,7 +4898,7 @@
    "day": 10,
    "rank": 241,
    "tip": "Ir taip toliau (ir t. t.) = and so on / etc.",
-   "order": 243
+   "order": 244
   },
   {
    "id": 244,
@@ -4898,7 +4918,7 @@
    "day": 10,
    "rank": 244,
    "tip": "Pirmyn, Lietuva! — heard at basketball games.",
-   "order": 244
+   "order": 245
   },
   {
    "id": 250,
@@ -4918,7 +4938,47 @@
    "day": 10,
    "rank": 250,
    "tip": "For 'ago' prefer 'prieš': prieš dvi dienas = two days ago.",
-   "order": 245
+   "order": 246
+  },
+  {
+   "id": 252,
+   "lt": "puikiai",
+   "en": "great / excellently",
+   "exampleEn": "You did it perfectly.",
+   "hi": "बहुत बढ़िया",
+   "pa": "ਬਹੁਤ ਵਧੀਆ (bahut vadhiya)",
+   "say": "पुइक्यै | PWEE-kyai",
+   "anchor": "puikiai sounds like 'pukka-ai' — 'ekdum pukka, first class!'",
+   "root": "",
+   "phraseLt": "Puikiai atrodai!",
+   "phraseEn": "You look great!",
+   "grammar": "puikus (excellent) — adverb form",
+   "type": "adverb",
+   "priority": "Useful",
+   "day": 10,
+   "rank": 252,
+   "tip": "Kaip sekasi? – Puikiai! = How's it going? – Great!",
+   "order": 247
+  },
+  {
+   "id": 253,
+   "lt": "metu",
+   "en": "at (that) time / currently",
+   "exampleEn": "At that time I lived in India.",
+   "hi": "उस समय / के दौरान",
+   "pa": "ਉਸ ਵੇਲੇ (us vele)",
+   "say": "मैतु | me-TU",
+   "anchor": "metu — 'tuo metu' = 'us waqt'. Sounds like 'main-tu' — me and you, back at that time.",
+   "root": "",
+   "phraseLt": "Tuo metu buvau Indijoje.",
+   "phraseEn": "At that time I was in India.",
+   "grammar": "metas (time, period) — 'at/during' form: tuo metu, šiuo metu",
+   "type": "noun",
+   "priority": "Useful",
+   "day": 10,
+   "rank": 253,
+   "tip": "Šiuo metu = at the moment — common in support replies.",
+   "order": 248
   },
   {
    "id": 229,
@@ -4938,27 +4998,7 @@
    "day": 10,
    "rank": 229,
    "tip": "Eik po velnių = go to hell — rude, use carefully.",
-   "order": 246
-  },
-  {
-   "id": 251,
-   "lt": "žiūrėk",
-   "en": "look! / watch!",
-   "exampleEn": "Look, it's snowing!",
-   "hi": "देखो!",
-   "pa": "ਵੇਖ! (vekh!)",
-   "say": "झ़िऊरेक | zhiu-RAYK",
-   "anchor": "žiūrėk sounds like 'zhoo-RAYK' — ends like Hindi 'dekh re!'",
-   "root": "",
-   "phraseLt": "Žiūrėk, sninga!",
-   "phraseEn": "Look, it's snowing!",
-   "grammar": "žiūrėti (to look, watch) — command to one person",
-   "type": "verb",
-   "priority": "Core",
-   "day": 11,
-   "rank": 251,
-   "tip": "Žiūrėk! also = 'look here' to get attention.",
-   "order": 247
+   "order": 249
   },
   {
    "id": 255,
@@ -4978,7 +5018,7 @@
    "day": 11,
    "rank": 255,
    "tip": "Polite: duokite. In shops say 'Gal galite duoti...?'",
-   "order": 248
+   "order": 250
   },
   {
    "id": 256,
@@ -4998,7 +5038,7 @@
    "day": 11,
    "rank": 256,
    "tip": "neturi + -ti verb = don't have to: Neturi eiti = you don't have to go.",
-   "order": 249
+   "order": 251
   },
   {
    "id": 258,
@@ -5018,7 +5058,7 @@
    "day": 11,
    "rank": 258,
    "tip": "Also 'of her' with some verbs: Didžiuojuosi ja = I'm proud of her.",
-   "order": 250
+   "order": 252
   },
   {
    "id": 259,
@@ -5038,7 +5078,7 @@
    "day": 11,
    "rank": 259,
    "tip": "Labai malonu! = Very nice to meet you. Man malonu = I'm pleased.",
-   "order": 251
+   "order": 253
   },
   {
    "id": 262,
@@ -5058,7 +5098,7 @@
    "day": 11,
    "rank": 262,
    "tip": "kažkas = something/someone; kažkur = somewhere; kažkada = sometime.",
-   "order": 252
+   "order": 254
   },
   {
    "id": 266,
@@ -5078,7 +5118,7 @@
    "day": 11,
    "rank": 266,
    "tip": "į darbą = to work; darbe = at work; iš darbo = from work.",
-   "order": 253
+   "order": 255
   },
   {
    "id": 267,
@@ -5098,7 +5138,7 @@
    "day": 11,
    "rank": 267,
    "tip": "Tikiuosi, kad... = I hope that... Great for closing support messages.",
-   "order": 254
+   "order": 256
   },
   {
    "id": 269,
@@ -5118,7 +5158,7 @@
    "day": 11,
    "rank": 269,
    "tip": "Ateik pas mane = come to my place. Polite: ateikite.",
-   "order": 255
+   "order": 257
   },
   {
    "id": 270,
@@ -5138,7 +5178,7 @@
    "day": 11,
    "rank": 270,
    "tip": "Greitai = quickly AND soon. Kuo greičiau = as soon as possible.",
-   "order": 256
+   "order": 258
   },
   {
    "id": 271,
@@ -5158,7 +5198,7 @@
    "day": 11,
    "rank": 271,
    "tip": "Spoken short form of 'manimi'.",
-   "order": 257
+   "order": 259
   },
   {
    "id": 272,
@@ -5178,47 +5218,67 @@
    "day": 11,
    "rank": 272,
    "tip": "Kas žino = who knows / dunno.",
-   "order": 258
-  },
-  {
-   "id": 252,
-   "lt": "puikiai",
-   "en": "great / excellently",
-   "exampleEn": "You did it perfectly.",
-   "hi": "बहुत बढ़िया",
-   "pa": "ਬਹੁਤ ਵਧੀਆ (bahut vadhiya)",
-   "say": "पुइक्यै | PWEE-kyai",
-   "anchor": "puikiai sounds like 'pukka-ai' — 'ekdum pukka, first class!'",
-   "root": "",
-   "phraseLt": "Puikiai atrodai!",
-   "phraseEn": "You look great!",
-   "grammar": "puikus (excellent) — adverb form",
-   "type": "adverb",
-   "priority": "Useful",
-   "day": 11,
-   "rank": 252,
-   "tip": "Kaip sekasi? – Puikiai! = How's it going? – Great!",
-   "order": 259
-  },
-  {
-   "id": 253,
-   "lt": "metu",
-   "en": "at (that) time / currently",
-   "exampleEn": "At that time I lived in India.",
-   "hi": "उस समय / के दौरान",
-   "pa": "ਉਸ ਵੇਲੇ (us vele)",
-   "say": "मैतु | me-TU",
-   "anchor": "metu — 'tuo metu' = 'us waqt'. Sounds like 'main-tu' — me and you, back at that time.",
-   "root": "",
-   "phraseLt": "Tuo metu buvau Indijoje.",
-   "phraseEn": "At that time I was in India.",
-   "grammar": "metas (time, period) — 'at/during' form: tuo metu, šiuo metu",
-   "type": "noun",
-   "priority": "Useful",
-   "day": 11,
-   "rank": 253,
-   "tip": "Šiuo metu = at the moment — common in support replies.",
    "order": 260
+  },
+  {
+   "id": 276,
+   "lt": "gera",
+   "en": "good (feminine) / it's nice",
+   "exampleEn": "It is a good idea.",
+   "hi": "अच्छी",
+   "pa": "ਚੰਗੀ (changi)",
+   "say": "गैरा | ge-RA",
+   "anchor": "gera sounds like 'gehra' (गहरा) — a deep idea is a good idea: Gera idėja!",
+   "root": "",
+   "phraseLt": "Gera idėja!",
+   "phraseEn": "Good idea!",
+   "grammar": "geras (good) — feminine form",
+   "type": "adjective",
+   "priority": "Core",
+   "day": 11,
+   "rank": 276,
+   "tip": "geras (m), gera (f). Man gera = I feel good.",
+   "order": 261
+  },
+  {
+   "id": 277,
+   "lt": "tavim",
+   "en": "(with) you",
+   "exampleEn": "I'm with you.",
+   "hi": "तुम्हारे साथ",
+   "pa": "ਤੇਰੇ ਨਾਲ (tere naal)",
+   "say": "तविम | ta-VIM",
+   "anchor": "tavim = short tavimi; tav- ~ Sanskrit तव (tava, your). Su tavim = tere saath.",
+   "root": "Sanskrit तव (tava, of you) — same pronoun stem, true cognate",
+   "phraseLt": "Aš su tavim.",
+   "phraseEn": "I'm with you.",
+   "grammar": "tu (you) — 'with' form, short spoken form of tavimi",
+   "type": "pronoun",
+   "priority": "Core",
+   "day": 11,
+   "rank": 277,
+   "tip": "Spoken short form of 'tavimi'.",
+   "order": 262
+  },
+  {
+   "id": 278,
+   "lt": "galime",
+   "en": "we can",
+   "exampleEn": "We can go tomorrow.",
+   "hi": "हम कर सकते हैं",
+   "pa": "ਅਸੀਂ ਕਰ ਸਕਦੇ ਹਾਂ (asin kar sakde haan)",
+   "say": "गालिमै | GA-li-me",
+   "anchor": "galiu (I can) → galime (we can). 'Yes we can' = 'Taip, galime!'",
+   "root": "",
+   "phraseLt": "Galime eiti rytoj.",
+   "phraseEn": "We can go tomorrow.",
+   "grammar": "galėti (can) — present: 'we can'",
+   "type": "verb",
+   "priority": "Core",
+   "day": 11,
+   "rank": 278,
+   "tip": "Ar galime...? = Can we...? Spoken short: galim.",
+   "order": 263
   },
   {
    "id": 254,
@@ -5238,7 +5298,7 @@
    "day": 11,
    "rank": 254,
    "tip": "metai is plural-only: vieni metai = one year, dveji metai = two years.",
-   "order": 261
+   "order": 264
   },
   {
    "id": 257,
@@ -5258,7 +5318,7 @@
    "day": 11,
    "rank": 257,
    "tip": "Liaukis + -ti verb: Liaukis rėkti = stop shouting. Polite: liaukitės.",
-   "order": 262
+   "order": 265
   },
   {
    "id": 260,
@@ -5278,7 +5338,7 @@
    "day": 11,
    "rank": 260,
    "tip": "Jokių problemų = no problem — great phrase for support chats.",
-   "order": 263
+   "order": 266
   },
   {
    "id": 261,
@@ -5298,7 +5358,7 @@
    "day": 11,
    "rank": 261,
    "tip": "Lyg ir = kind of / sort of: lyg ir supratau = I sort of understood.",
-   "order": 264
+   "order": 267
   },
   {
    "id": 263,
@@ -5318,7 +5378,7 @@
    "day": 11,
    "rank": 263,
    "tip": "Formal emails: Gerbiama ponia = Dear Madam.",
-   "order": 265
+   "order": 268
   },
   {
    "id": 264,
@@ -5338,7 +5398,7 @@
    "day": 11,
    "rank": 264,
    "tip": "Rimtai? = Really?! — very common reaction in chats.",
-   "order": 266
+   "order": 269
   },
   {
    "id": 268,
@@ -5358,7 +5418,7 @@
    "day": 11,
    "rank": 268,
    "tip": "Šiandien (today) comes from šią dieną (this day).",
-   "order": 267
+   "order": 270
   },
   {
    "id": 273,
@@ -5378,7 +5438,7 @@
    "day": 11,
    "rank": 273,
    "tip": "pats (he himself), pati (she herself); 'mano pati' colloquially = my wife.",
-   "order": 268
+   "order": 271
   },
   {
    "id": 274,
@@ -5398,7 +5458,27 @@
    "day": 11,
    "rank": 274,
    "tip": "kuri (f), kuris (m).",
-   "order": 269
+   "order": 272
+  },
+  {
+   "id": 279,
+   "lt": "laiką",
+   "en": "time (object)",
+   "exampleEn": "I work all the time.",
+   "hi": "समय (को) / वक़्त",
+   "pa": "ਸਮਾਂ / ਵੇਲਾ (samaan / vela)",
+   "say": "लाइका | LAI-kaa",
+   "anchor": "laiką — visą laiką = 'saara time / hamesha'.",
+   "root": "",
+   "phraseLt": "Visą laiką dirbu.",
+   "phraseEn": "I work all the time.",
+   "grammar": "laikas (time) — object form",
+   "type": "noun",
+   "priority": "Useful",
+   "day": 11,
+   "rank": 279,
+   "tip": "Visą laiką = all the time; but 'I have time' = Turiu laiko (not laiką).",
+   "order": 273
   },
   {
    "id": 275,
@@ -5418,67 +5498,7 @@
    "day": 11,
    "rank": 275,
    "tip": "Film-only (knights, army); in real life say 'pone'.",
-   "order": 270
-  },
-  {
-   "id": 276,
-   "lt": "gera",
-   "en": "good (feminine) / it's nice",
-   "exampleEn": "It is a good idea.",
-   "hi": "अच्छी",
-   "pa": "ਚੰਗੀ (changi)",
-   "say": "गैरा | ge-RA",
-   "anchor": "gera sounds like 'gehra' (गहरा) — a deep idea is a good idea: Gera idėja!",
-   "root": "",
-   "phraseLt": "Gera idėja!",
-   "phraseEn": "Good idea!",
-   "grammar": "geras (good) — feminine form",
-   "type": "adjective",
-   "priority": "Core",
-   "day": 12,
-   "rank": 276,
-   "tip": "geras (m), gera (f). Man gera = I feel good.",
-   "order": 271
-  },
-  {
-   "id": 277,
-   "lt": "tavim",
-   "en": "(with) you",
-   "exampleEn": "I'm with you.",
-   "hi": "तुम्हारे साथ",
-   "pa": "ਤੇਰੇ ਨਾਲ (tere naal)",
-   "say": "तविम | ta-VIM",
-   "anchor": "tavim = short tavimi; tav- ~ Sanskrit तव (tava, your). Su tavim = tere saath.",
-   "root": "Sanskrit तव (tava, of you) — same pronoun stem, true cognate",
-   "phraseLt": "Aš su tavim.",
-   "phraseEn": "I'm with you.",
-   "grammar": "tu (you) — 'with' form, short spoken form of tavimi",
-   "type": "pronoun",
-   "priority": "Core",
-   "day": 12,
-   "rank": 277,
-   "tip": "Spoken short form of 'tavimi'.",
-   "order": 272
-  },
-  {
-   "id": 278,
-   "lt": "galime",
-   "en": "we can",
-   "exampleEn": "We can go tomorrow.",
-   "hi": "हम कर सकते हैं",
-   "pa": "ਅਸੀਂ ਕਰ ਸਕਦੇ ਹਾਂ (asin kar sakde haan)",
-   "say": "गालिमै | GA-li-me",
-   "anchor": "galiu (I can) → galime (we can). 'Yes we can' = 'Taip, galime!'",
-   "root": "",
-   "phraseLt": "Galime eiti rytoj.",
-   "phraseEn": "We can go tomorrow.",
-   "grammar": "galėti (can) — present: 'we can'",
-   "type": "verb",
-   "priority": "Core",
-   "day": 12,
-   "rank": 278,
-   "tip": "Ar galime...? = Can we...? Spoken short: galim.",
-   "order": 273
+   "order": 274
   },
   {
    "id": 280,
@@ -5498,7 +5518,7 @@
    "day": 12,
    "rank": 280,
    "tip": "Matau = I see (with eyes, and 'I get it').",
-   "order": 274
+   "order": 275
   },
   {
    "id": 282,
@@ -5518,7 +5538,7 @@
    "day": 12,
    "rank": 282,
    "tip": "matau (I see) → mačiau (I saw): t changes to č.",
-   "order": 275
+   "order": 276
   },
   {
    "id": 286,
@@ -5538,7 +5558,7 @@
    "day": 12,
    "rank": 286,
    "tip": "Ar galėčiau...? = Could I...? — polite request.",
-   "order": 276
+   "order": 277
   },
   {
    "id": 290,
@@ -5558,7 +5578,7 @@
    "day": 12,
    "rank": 290,
    "tip": "visas (m), visa (f), visi (all, plural); viskas = everything.",
-   "order": 277
+   "order": 278
   },
   {
    "id": 291,
@@ -5578,7 +5598,7 @@
    "day": 12,
    "rank": 291,
    "tip": "ši (f), šis (m). Šiandien = this day = today.",
-   "order": 278
+   "order": 279
   },
   {
    "id": 292,
@@ -5598,7 +5618,7 @@
    "day": 12,
    "rank": 292,
    "tip": "Iki rytoj! = See you tomorrow! Poryt = day after tomorrow (parson).",
-   "order": 279
+   "order": 280
   },
   {
    "id": 293,
@@ -5618,7 +5638,7 @@
    "day": 12,
    "rank": 293,
    "tip": "pinigai is plural only — money is always 'they' in Lithuanian.",
-   "order": 280
+   "order": 281
   },
   {
    "id": 295,
@@ -5638,7 +5658,7 @@
    "day": 12,
    "rank": 295,
    "tip": "naktį = at night; šiąnakt = tonight; Labanakt = good night.",
-   "order": 281
+   "order": 282
   },
   {
    "id": 296,
@@ -5658,7 +5678,7 @@
    "day": 12,
    "rank": 296,
    "tip": "turėjo + -ti verb = had to / was supposed to.",
-   "order": 282
+   "order": 283
   },
   {
    "id": 298,
@@ -5678,7 +5698,7 @@
    "day": 12,
    "rank": 298,
    "tip": "Viso gero = goodbye; iš viso = in total / at all.",
-   "order": 283
+   "order": 284
   },
   {
    "id": 299,
@@ -5698,27 +5718,107 @@
    "day": 12,
    "rank": 299,
    "tip": "Sakau, kad... = I'm saying that...",
-   "order": 284
+   "order": 285
   },
   {
-   "id": 279,
-   "lt": "laiką",
-   "en": "time (object)",
-   "exampleEn": "I work all the time.",
-   "hi": "समय (को) / वक़्त",
-   "pa": "ਸਮਾਂ / ਵੇਲਾ (samaan / vela)",
-   "say": "लाइका | LAI-kaa",
-   "anchor": "laiką — visą laiką = 'saara time / hamesha'.",
+   "id": 301,
+   "lt": "tarp",
+   "en": "between / among",
+   "exampleEn": "The cat sits between two chairs.",
+   "hi": "बीच में",
+   "pa": "ਵਿਚਕਾਰ (vichkaar)",
+   "say": "तर्प | TARP",
+   "anchor": "Sounds like 'tarp' — a tarpaulin stretched BETWEEN two poles at an Ambala wedding tent.",
    "root": "",
-   "phraseLt": "Visą laiką dirbu.",
-   "phraseEn": "I work all the time.",
-   "grammar": "laikas (time) — object form",
-   "type": "noun",
-   "priority": "Useful",
+   "phraseLt": "tarp mūsų",
+   "phraseEn": "between us",
+   "grammar": "base form",
+   "type": "preposition",
+   "priority": "Core",
    "day": 12,
-   "rank": 279,
-   "tip": "Visą laiką = all the time; but 'I have time' = Turiu laiko (not laiką).",
-   "order": 285
+   "rank": 301,
+   "tip": "Takes the 'of' form (genitive): tarp mūsų, tarp draugų.",
+   "order": 286
+  },
+  {
+   "id": 303,
+   "lt": "šiek",
+   "en": "a bit (in 'šiek tiek' = a little)",
+   "exampleEn": "I speak a little Lithuanian.",
+   "hi": "थोड़ा (šiek tiek = थोड़ा सा)",
+   "pa": "ਥੋੜ੍ਹਾ (thorha)",
+   "say": "शिएक | SHIEK",
+   "anchor": "šiek tiek — sounds like 'shake, tick': give the chai a little shake, tick, done — just a little bit.",
+   "root": "",
+   "phraseLt": "Šiek tiek kalbu lietuviškai.",
+   "phraseEn": "I speak a little Lithuanian.",
+   "grammar": "base form; almost always in the pair 'šiek tiek'",
+   "type": "adverb",
+   "priority": "Core",
+   "day": 12,
+   "rank": 303,
+   "tip": "Your go-to line: 'Šiek tiek kalbu lietuviškai' = I speak a little Lithuanian.",
+   "order": 287
+  },
+  {
+   "id": 304,
+   "lt": "pasakė",
+   "en": "said / told (he/she/they)",
+   "exampleEn": "She said hello to me.",
+   "hi": "(उसने) कहा / बताया",
+   "pa": "(ਉਸਨੇ) ਕਿਹਾ (usne kiha)",
+   "say": "पसाके | pa-SA-kay",
+   "anchor": "sakyti = to say — sounds like 'sach kahe' (सच कहे): pa-SAK-ė = he SAID it, done.",
+   "root": "",
+   "phraseLt": "Jis pasakė tiesą.",
+   "phraseEn": "He told the truth.",
+   "grammar": "pasakyti (to say, tell) — past tense: he/she/they said",
+   "type": "verb",
+   "priority": "Core",
+   "day": 12,
+   "rank": 304,
+   "tip": "pa- makes it one finished act: sakė = said/was saying; pasakė = told (done).",
+   "order": 288
+  },
+  {
+   "id": 305,
+   "lt": "turite",
+   "en": "you have (plural/polite)",
+   "exampleEn": "Do you have a pen?",
+   "hi": "आपके पास है",
+   "pa": "ਤੁਹਾਡੇ ਕੋਲ ਹੈ (tuhade kol hai)",
+   "say": "तुरितै | TU-ri-teh",
+   "anchor": "TURite — sounds like 'tour-ite': at the tourist office, 'Ar turite žemėlapį?' = do you have a map? Like 'aapke paas hai?'",
+   "root": "",
+   "phraseLt": "Ar turite laiko?",
+   "phraseEn": "Do you have time?",
+   "grammar": "turėti (to have) — 'you have', present, plural or polite",
+   "type": "verb",
+   "priority": "Core",
+   "day": 12,
+   "rank": 305,
+   "tip": "Polite shop phrase: 'Ar turite...?' = Do you have...? Use it in Maxima or a pharmacy.",
+   "order": 289
+  },
+  {
+   "id": 306,
+   "lt": "atleiskit",
+   "en": "sorry / forgive me (plural or polite)",
+   "exampleEn": "Sorry, I am late today.",
+   "hi": "माफ़ कीजिए",
+   "pa": "ਮਾਫ਼ ਕਰਨਾ (maaf karna)",
+   "say": "अतलेइस्कित | at-LAYS-kit",
+   "anchor": "at-LEIS-kit — sounds like 'let it slide, kit!': you bump someone on the trolleybus — 'Atleiskit!' = please forgive me.",
+   "root": "",
+   "phraseLt": "Atleiskit, aš vėluoju.",
+   "phraseEn": "Sorry, I'm late.",
+   "grammar": "atleisti (to forgive) — command 'forgive (me)', spoken short form of atleiskite",
+   "type": "greeting/phrase",
+   "priority": "Core",
+   "day": 12,
+   "rank": 306,
+   "tip": "Atsiprašau = excuse me/sorry (most common); atleiskit = forgive me (a bit stronger). To a friend: atleisk.",
+   "order": 290
   },
   {
    "id": 281,
@@ -5738,7 +5838,7 @@
    "day": 12,
    "rank": 281,
    "tip": "Nuostabu! = Wonderful! — compliment food, views, news.",
-   "order": 286
+   "order": 291
   },
   {
    "id": 283,
@@ -5758,7 +5858,7 @@
    "day": 12,
    "rank": 283,
    "tip": "teisybė = truth; teisė = right / law.",
-   "order": 287
+   "order": 292
   },
   {
    "id": 284,
@@ -5778,7 +5878,7 @@
    "day": 12,
    "rank": 284,
    "tip": "Visą gyvenimą = all my life.",
-   "order": 288
+   "order": 293
   },
   {
    "id": 285,
@@ -5798,7 +5898,7 @@
    "day": 12,
    "rank": 285,
    "tip": "Visiškai sutinku = I totally agree.",
-   "order": 289
+   "order": 294
   },
   {
    "id": 287,
@@ -5818,7 +5918,7 @@
    "day": 12,
    "rank": 287,
    "tip": "tėtis = dad (warm), tėvas = father (formal).",
-   "order": 290
+   "order": 295
   },
   {
    "id": 289,
@@ -5838,7 +5938,7 @@
    "day": 12,
    "rank": 289,
    "tip": "Same as 'tada'. Jei..., tuomet... = If..., then...",
-   "order": 291
+   "order": 296
   },
   {
    "id": 294,
@@ -5858,7 +5958,7 @@
    "day": 12,
    "rank": 294,
    "tip": "Visų pirma = first of all; visų laikų = of all time.",
-   "order": 292
+   "order": 297
   },
   {
    "id": 297,
@@ -5878,7 +5978,7 @@
    "day": 12,
    "rank": 297,
    "tip": "Nieko tokio! = No problem / That's okay — reply to 'sorry'.",
-   "order": 293
+   "order": 298
   },
   {
    "id": 300,
@@ -5898,106 +5998,6 @@
    "day": 12,
    "rank": 300,
    "tip": "Beveik niekada = almost never.",
-   "order": 294
-  },
-  {
-   "id": 301,
-   "lt": "tarp",
-   "en": "between / among",
-   "exampleEn": "The cat sits between two chairs.",
-   "hi": "बीच में",
-   "pa": "ਵਿਚਕਾਰ (vichkaar)",
-   "say": "तर्प | TARP",
-   "anchor": "Sounds like 'tarp' — a tarpaulin stretched BETWEEN two poles at an Ambala wedding tent.",
-   "root": "",
-   "phraseLt": "tarp mūsų",
-   "phraseEn": "between us",
-   "grammar": "base form",
-   "type": "preposition",
-   "priority": "Core",
-   "day": 13,
-   "rank": 301,
-   "tip": "Takes the 'of' form (genitive): tarp mūsų, tarp draugų.",
-   "order": 295
-  },
-  {
-   "id": 303,
-   "lt": "šiek",
-   "en": "a bit (in 'šiek tiek' = a little)",
-   "exampleEn": "I speak a little Lithuanian.",
-   "hi": "थोड़ा (šiek tiek = थोड़ा सा)",
-   "pa": "ਥੋੜ੍ਹਾ (thorha)",
-   "say": "शिएक | SHIEK",
-   "anchor": "šiek tiek — sounds like 'shake, tick': give the chai a little shake, tick, done — just a little bit.",
-   "root": "",
-   "phraseLt": "Šiek tiek kalbu lietuviškai.",
-   "phraseEn": "I speak a little Lithuanian.",
-   "grammar": "base form; almost always in the pair 'šiek tiek'",
-   "type": "adverb",
-   "priority": "Core",
-   "day": 13,
-   "rank": 303,
-   "tip": "Your go-to line: 'Šiek tiek kalbu lietuviškai' = I speak a little Lithuanian.",
-   "order": 296
-  },
-  {
-   "id": 304,
-   "lt": "pasakė",
-   "en": "said / told (he/she/they)",
-   "exampleEn": "She said hello to me.",
-   "hi": "(उसने) कहा / बताया",
-   "pa": "(ਉਸਨੇ) ਕਿਹਾ (usne kiha)",
-   "say": "पसाके | pa-SA-kay",
-   "anchor": "sakyti = to say — sounds like 'sach kahe' (सच कहे): pa-SAK-ė = he SAID it, done.",
-   "root": "",
-   "phraseLt": "Jis pasakė tiesą.",
-   "phraseEn": "He told the truth.",
-   "grammar": "pasakyti (to say, tell) — past tense: he/she/they said",
-   "type": "verb",
-   "priority": "Core",
-   "day": 13,
-   "rank": 304,
-   "tip": "pa- makes it one finished act: sakė = said/was saying; pasakė = told (done).",
-   "order": 297
-  },
-  {
-   "id": 305,
-   "lt": "turite",
-   "en": "you have (plural/polite)",
-   "exampleEn": "Do you have a pen?",
-   "hi": "आपके पास है",
-   "pa": "ਤੁਹਾਡੇ ਕੋਲ ਹੈ (tuhade kol hai)",
-   "say": "तुरितै | TU-ri-teh",
-   "anchor": "TURite — sounds like 'tour-ite': at the tourist office, 'Ar turite žemėlapį?' = do you have a map? Like 'aapke paas hai?'",
-   "root": "",
-   "phraseLt": "Ar turite laiko?",
-   "phraseEn": "Do you have time?",
-   "grammar": "turėti (to have) — 'you have', present, plural or polite",
-   "type": "verb",
-   "priority": "Core",
-   "day": 13,
-   "rank": 305,
-   "tip": "Polite shop phrase: 'Ar turite...?' = Do you have...? Use it in Maxima or a pharmacy.",
-   "order": 298
-  },
-  {
-   "id": 306,
-   "lt": "atleiskit",
-   "en": "sorry / forgive me (plural or polite)",
-   "exampleEn": "Sorry, I am late today.",
-   "hi": "माफ़ कीजिए",
-   "pa": "ਮਾਫ਼ ਕਰਨਾ (maaf karna)",
-   "say": "अतलेइस्कित | at-LAYS-kit",
-   "anchor": "at-LEIS-kit — sounds like 'let it slide, kit!': you bump someone on the trolleybus — 'Atleiskit!' = please forgive me.",
-   "root": "",
-   "phraseLt": "Atleiskit, aš vėluoju.",
-   "phraseEn": "Sorry, I'm late.",
-   "grammar": "atleisti (to forgive) — command 'forgive (me)', spoken short form of atleiskite",
-   "type": "greeting/phrase",
-   "priority": "Core",
-   "day": 13,
-   "rank": 306,
-   "tip": "Atsiprašau = excuse me/sorry (most common); atleiskit = forgive me (a bit stronger). To a friend: atleisk.",
    "order": 299
   },
   {
@@ -6201,6 +6201,86 @@
    "order": 309
   },
   {
+   "id": 326,
+   "lt": "vėliau",
+   "en": "later",
+   "exampleEn": "I will call you later.",
+   "hi": "बाद में",
+   "pa": "ਬਾਅਦ ਵਿੱਚ (baad vich)",
+   "say": "वेल्याउ | vay-LYOW",
+   "anchor": "vėlai = late → vėliau = later. Sounds like 'vela' (वेला, time): at another vela — later.",
+   "root": "",
+   "phraseLt": "Pasimatysim vėliau.",
+   "phraseEn": "See you later.",
+   "grammar": "vėlai (late) — comparative: 'later'",
+   "type": "adverb",
+   "priority": "Core",
+   "day": 13,
+   "rank": 326,
+   "tip": "Vėliau = later; per vėlu = too late.",
+   "order": 310
+  },
+  {
+   "id": 327,
+   "lt": "turėjau",
+   "en": "I had / I had to",
+   "exampleEn": "I had a cat as a child.",
+   "hi": "मेरे पास था / मुझे ... पड़ा",
+   "pa": "ਮੇਰੇ ਕੋਲ ਸੀ (mere kol si)",
+   "say": "तुरेयाउ | tu-RAY-yow",
+   "anchor": "turiu = I have → turėjau = I had. 'Turėjau eiti' = I had to go — like 'mujhe jaana pada'.",
+   "root": "",
+   "phraseLt": "Turėjau daug darbo.",
+   "phraseEn": "I had a lot of work.",
+   "grammar": "turėti (to have) — past tense: 'I had'",
+   "type": "verb",
+   "priority": "Core",
+   "day": 13,
+   "rank": 327,
+   "tip": "Turėjau + infinitive = I had to: Turėjau dirbti = I had to work.",
+   "order": 311
+  },
+  {
+   "id": 329,
+   "lt": "trys",
+   "en": "three",
+   "exampleEn": "I have three brothers.",
+   "hi": "तीन",
+   "pa": "ਤਿੰਨ (tinn)",
+   "say": "त्रीस | TREES",
+   "anchor": "trys ~ Sanskrit त्रि (tri) / Hindi तीन — a trishul has three prongs.",
+   "root": "Sanskrit त्रि (tri, three) — true cognate",
+   "phraseLt": "trys draugai",
+   "phraseEn": "three friends",
+   "grammar": "base form",
+   "type": "number",
+   "priority": "Core",
+   "day": 13,
+   "rank": 329,
+   "tip": "Changes form: trys (subject), tris (object): Turiu tris vaikus.",
+   "order": 312
+  },
+  {
+   "id": 332,
+   "lt": "dvi",
+   "en": "two (feminine)",
+   "exampleEn": "I want two cups of tea.",
+   "hi": "दो",
+   "pa": "ਦੋ (do)",
+   "say": "द्वि | DVI",
+   "anchor": "dvi ~ Sanskrit द्वि (dvi) / Hindi दो — as in 'dwitiya', 'Dwivedi'. Dvi for feminine nouns: dvi arbatos.",
+   "root": "Sanskrit द्वि (dvi, two) — true cognate",
+   "phraseLt": "dvi arbatos",
+   "phraseEn": "two teas",
+   "grammar": "du (two) — feminine form",
+   "type": "number",
+   "priority": "Core",
+   "day": 13,
+   "rank": 332,
+   "tip": "du with masculine nouns (du draugai), dvi with feminine (dvi merginos).",
+   "order": 313
+  },
+  {
    "id": 308,
    "lt": "šito",
    "en": "of this / this (after 'not')",
@@ -6218,7 +6298,7 @@
    "day": 13,
    "rank": 308,
    "tip": "Šitas/šita is very colloquial for 'this'; written Lithuanian prefers šis/ši.",
-   "order": 310
+   "order": 314
   },
   {
    "id": 309,
@@ -6238,7 +6318,7 @@
    "day": 13,
    "rank": 309,
    "tip": "Leisk man... = Let me...; polite: leiskite. Same verb as atleisti (forgive = let off).",
-   "order": 311
+   "order": 315
   },
   {
    "id": 310,
@@ -6258,7 +6338,7 @@
    "day": 13,
    "rank": 310,
    "tip": "anksti = early; anksčiau = earlier/before; kaip anksčiau = as before.",
-   "order": 312
+   "order": 316
   },
   {
    "id": 313,
@@ -6278,7 +6358,7 @@
    "day": 13,
    "rank": 313,
    "tip": "Gana gerai = pretty good — a perfect reply to 'Kaip sekasi?'. Gana! alone = Enough!",
-   "order": 313
+   "order": 317
   },
   {
    "id": 318,
@@ -6298,7 +6378,7 @@
    "day": 13,
    "rank": 318,
    "tip": "Used for any person: Aš matau save = I see myself. Not English 'save'!",
-   "order": 314
+   "order": 318
   },
   {
    "id": 319,
@@ -6318,7 +6398,7 @@
    "day": 13,
    "rank": 319,
    "tip": "Same word for 'of that (fem.)' and 'those (fem.)': tos moters = of that woman; tos moterys = those women.",
-   "order": 315
+   "order": 319
   },
   {
    "id": 323,
@@ -6338,7 +6418,7 @@
    "day": 13,
    "rank": 323,
    "tip": "labiau = 'more' with feelings/adjectives (labiau patinka); daugiau = more quantity (daugiau arbatos).",
-   "order": 316
+   "order": 320
   },
   {
    "id": 325,
@@ -6358,87 +6438,67 @@
    "day": 13,
    "rank": 325,
    "tip": "Turbūt also means 'probably' and is shorter and very common.",
-   "order": 317
-  },
-  {
-   "id": 326,
-   "lt": "vėliau",
-   "en": "later",
-   "exampleEn": "I will call you later.",
-   "hi": "बाद में",
-   "pa": "ਬਾਅਦ ਵਿੱਚ (baad vich)",
-   "say": "वेल्याउ | vay-LYOW",
-   "anchor": "vėlai = late → vėliau = later. Sounds like 'vela' (वेला, time): at another vela — later.",
-   "root": "",
-   "phraseLt": "Pasimatysim vėliau.",
-   "phraseEn": "See you later.",
-   "grammar": "vėlai (late) — comparative: 'later'",
-   "type": "adverb",
-   "priority": "Core",
-   "day": 14,
-   "rank": 326,
-   "tip": "Vėliau = later; per vėlu = too late.",
-   "order": 318
-  },
-  {
-   "id": 327,
-   "lt": "turėjau",
-   "en": "I had / I had to",
-   "exampleEn": "I had a cat as a child.",
-   "hi": "मेरे पास था / मुझे ... पड़ा",
-   "pa": "ਮੇਰੇ ਕੋਲ ਸੀ (mere kol si)",
-   "say": "तुरेयाउ | tu-RAY-yow",
-   "anchor": "turiu = I have → turėjau = I had. 'Turėjau eiti' = I had to go — like 'mujhe jaana pada'.",
-   "root": "",
-   "phraseLt": "Turėjau daug darbo.",
-   "phraseEn": "I had a lot of work.",
-   "grammar": "turėti (to have) — past tense: 'I had'",
-   "type": "verb",
-   "priority": "Core",
-   "day": 14,
-   "rank": 327,
-   "tip": "Turėjau + infinitive = I had to: Turėjau dirbti = I had to work.",
-   "order": 319
-  },
-  {
-   "id": 329,
-   "lt": "trys",
-   "en": "three",
-   "exampleEn": "I have three brothers.",
-   "hi": "तीन",
-   "pa": "ਤਿੰਨ (tinn)",
-   "say": "त्रीस | TREES",
-   "anchor": "trys ~ Sanskrit त्रि (tri) / Hindi तीन — a trishul has three prongs.",
-   "root": "Sanskrit त्रि (tri, three) — true cognate",
-   "phraseLt": "trys draugai",
-   "phraseEn": "three friends",
-   "grammar": "base form",
-   "type": "number",
-   "priority": "Core",
-   "day": 14,
-   "rank": 329,
-   "tip": "Changes form: trys (subject), tris (object): Turiu tris vaikus.",
-   "order": 320
-  },
-  {
-   "id": 332,
-   "lt": "dvi",
-   "en": "two (feminine)",
-   "exampleEn": "I want two cups of tea.",
-   "hi": "दो",
-   "pa": "ਦੋ (do)",
-   "say": "द्वि | DVI",
-   "anchor": "dvi ~ Sanskrit द्वि (dvi) / Hindi दो — as in 'dwitiya', 'Dwivedi'. Dvi for feminine nouns: dvi arbatos.",
-   "root": "Sanskrit द्वि (dvi, two) — true cognate",
-   "phraseLt": "dvi arbatos",
-   "phraseEn": "two teas",
-   "grammar": "du (two) — feminine form",
-   "type": "number",
-   "priority": "Core",
-   "day": 14,
-   "rank": 332,
-   "tip": "du with masculine nouns (du draugai), dvi with feminine (dvi merginos).",
    "order": 321
+  },
+  {
+   "id": 328,
+   "lt": "ilgai",
+   "en": "for a long time / long",
+   "exampleEn": "I waited for a long time.",
+   "hi": "बहुत देर तक / लंबे समय तक",
+   "pa": "ਬੜੀ ਦੇਰ (bari der)",
+   "say": "इल्गै | il-GAI",
+   "anchor": "ilgas ~ Sanskrit दीर्घ (dīrgha, long) — same ancient word. Ilgai = 'deergh kaal', like the queue at the Vilnius polyclinic.",
+   "root": "Sanskrit दीर्घ (dīrgha, long) — true cognate (via ilgas)",
+   "phraseLt": "Ilgai laukiau.",
+   "phraseEn": "I waited a long time.",
+   "grammar": "ilgas (long) — adverb: 'for long'",
+   "type": "adverb",
+   "priority": "Useful",
+   "day": 13,
+   "rank": 328,
+   "tip": "For 'long time no see' Lithuanians say 'Seniai nesimatėm', not ilgai.",
+   "order": 322
+  },
+  {
+   "id": 330,
+   "lt": "duris",
+   "en": "door (object form)",
+   "exampleEn": "Please close the door.",
+   "hi": "दरवाज़ा",
+   "pa": "ਦਰਵਾਜ਼ਾ (darvaaza)",
+   "say": "दुरिस | du-RIS",
+   "anchor": "durys ~ Sanskrit द्वार (dvār) / 'dwar', दरवाज़ा — door! Always plural in Lithuanian.",
+   "root": "Sanskrit द्वार् (dvār, door) — true cognate",
+   "phraseLt": "Uždaryk duris.",
+   "phraseEn": "Close the door.",
+   "grammar": "durys (door; always plural) — object form",
+   "type": "noun",
+   "priority": "Useful",
+   "day": 13,
+   "rank": 330,
+   "tip": "Durys is always plural: atidaryk duris = open the door.",
+   "order": 323
+  },
+  {
+   "id": 331,
+   "lt": "vieta",
+   "en": "place / seat / spot",
+   "exampleEn": "This is a nice place.",
+   "hi": "जगह",
+   "pa": "ਜਗ੍ਹਾ / ਥਾਂ (jagah / thaan)",
+   "say": "विएता | vie-TA",
+   "anchor": "vieta — sounds like 'vee-eta, yeh jagah?': on the trolleybus, 'Ar ši vieta laisva?' = is this seat free?",
+   "root": "",
+   "phraseLt": "Graži vieta.",
+   "phraseEn": "Beautiful place.",
+   "grammar": "base form",
+   "type": "noun",
+   "priority": "Useful",
+   "day": 13,
+   "rank": 331,
+   "tip": "Ar ši vieta laisva? = Is this seat free? Useful in cafés and buses.",
+   "order": 324
   },
   {
    "id": 336,
@@ -6458,7 +6518,7 @@
    "day": 14,
    "rank": 336,
    "tip": "Ką sakei? = What did you say? (to a friend). Polite: Ką sakėte?",
-   "order": 322
+   "order": 325
   },
   {
    "id": 338,
@@ -6478,7 +6538,7 @@
    "day": 14,
    "rank": 338,
    "tip": "vakar = yesterday; šiandien = today; rytoj = tomorrow. Vakaras = evening.",
-   "order": 323
+   "order": 326
   },
   {
    "id": 343,
@@ -6498,7 +6558,7 @@
    "day": 14,
    "rank": 343,
    "tip": "Kokia kalba? = Which language? Kalbu angliškai = I speak English.",
-   "order": 324
+   "order": 327
   },
   {
    "id": 344,
@@ -6518,7 +6578,7 @@
    "day": 14,
    "rank": 344,
    "tip": "Lifesaver: 'Nesuprantu, gal galite angliškai?' = I don't understand, could you say it in English?",
-   "order": 325
+   "order": 328
   },
   {
    "id": 346,
@@ -6538,7 +6598,7 @@
    "day": 14,
    "rank": 346,
    "tip": "Kitas = next/other; kitą kartą = next time; kiti = others.",
-   "order": 326
+   "order": 329
   },
   {
    "id": 350,
@@ -6558,67 +6618,107 @@
    "day": 14,
    "rank": 350,
    "tip": "Ką darai? = What are you doing? — a casual 'what's up' by text.",
-   "order": 327
-  },
-  {
-   "id": 328,
-   "lt": "ilgai",
-   "en": "for a long time / long",
-   "exampleEn": "I waited for a long time.",
-   "hi": "बहुत देर तक / लंबे समय तक",
-   "pa": "ਬੜੀ ਦੇਰ (bari der)",
-   "say": "इल्गै | il-GAI",
-   "anchor": "ilgas ~ Sanskrit दीर्घ (dīrgha, long) — same ancient word. Ilgai = 'deergh kaal', like the queue at the Vilnius polyclinic.",
-   "root": "Sanskrit दीर्घ (dīrgha, long) — true cognate (via ilgas)",
-   "phraseLt": "Ilgai laukiau.",
-   "phraseEn": "I waited a long time.",
-   "grammar": "ilgas (long) — adverb: 'for long'",
-   "type": "adverb",
-   "priority": "Useful",
-   "day": 14,
-   "rank": 328,
-   "tip": "For 'long time no see' Lithuanians say 'Seniai nesimatėm', not ilgai.",
-   "order": 328
-  },
-  {
-   "id": 330,
-   "lt": "duris",
-   "en": "door (object form)",
-   "exampleEn": "Please close the door.",
-   "hi": "दरवाज़ा",
-   "pa": "ਦਰਵਾਜ਼ਾ (darvaaza)",
-   "say": "दुरिस | du-RIS",
-   "anchor": "durys ~ Sanskrit द्वार (dvār) / 'dwar', दरवाज़ा — door! Always plural in Lithuanian.",
-   "root": "Sanskrit द्वार् (dvār, door) — true cognate",
-   "phraseLt": "Uždaryk duris.",
-   "phraseEn": "Close the door.",
-   "grammar": "durys (door; always plural) — object form",
-   "type": "noun",
-   "priority": "Useful",
-   "day": 14,
-   "rank": 330,
-   "tip": "Durys is always plural: atidaryk duris = open the door.",
-   "order": 329
-  },
-  {
-   "id": 331,
-   "lt": "vieta",
-   "en": "place / seat / spot",
-   "exampleEn": "This is a nice place.",
-   "hi": "जगह",
-   "pa": "ਜਗ੍ਹਾ / ਥਾਂ (jagah / thaan)",
-   "say": "विएता | vie-TA",
-   "anchor": "vieta — sounds like 'vee-eta, yeh jagah?': on the trolleybus, 'Ar ši vieta laisva?' = is this seat free?",
-   "root": "",
-   "phraseLt": "Graži vieta.",
-   "phraseEn": "Beautiful place.",
-   "grammar": "base form",
-   "type": "noun",
-   "priority": "Useful",
-   "day": 14,
-   "rank": 331,
-   "tip": "Ar ši vieta laisva? = Is this seat free? Useful in cafés and buses.",
    "order": 330
+  },
+  {
+   "id": 352,
+   "lt": "einu",
+   "en": "I go / I'm going",
+   "exampleEn": "I am going home now.",
+   "hi": "मैं जाता हूँ / जा रहा हूँ",
+   "pa": "ਮੈਂ ਜਾਂਦਾ ਹਾਂ (main jaanda haan)",
+   "say": "ऐइनु | ay-NU",
+   "anchor": "eiti ~ Sanskrit इ (i, to go), एति (eti, he goes). Einu = I go: 'Einu namo' at the end of your shift.",
+   "root": "Sanskrit इ (i, to go), एति (eti, goes) — true cognate",
+   "phraseLt": "Einu namo.",
+   "phraseEn": "I'm going home.",
+   "grammar": "eiti (to go) — 'I go', present",
+   "type": "verb",
+   "priority": "Core",
+   "day": 14,
+   "rank": 352,
+   "tip": "Einu! = I'm coming/going! Einu namo = I'm going home.",
+   "order": 331
+  },
+  {
+   "id": 353,
+   "lt": "būsiu",
+   "en": "I will be",
+   "exampleEn": "I will be home at six.",
+   "hi": "मैं रहूँगा / होऊँगा",
+   "pa": "ਮੈਂ ਹੋਵਾਂਗਾ (main hovaanga)",
+   "say": "बूस्यु | BOO-syu",
+   "anchor": "būti ~ Sanskrit भू (bhū) — think 'bhavishya' = future! Būsiu = I will be.",
+   "root": "Sanskrit भू (bhū, to be) — true cognate",
+   "phraseLt": "Būsiu namie.",
+   "phraseEn": "I'll be home.",
+   "grammar": "būti (to be) — future: 'I will be'",
+   "type": "verb",
+   "priority": "Core",
+   "day": 14,
+   "rank": 353,
+   "tip": "Tuoj būsiu = I'll be there in a moment.",
+   "order": 332
+  },
+  {
+   "id": 355,
+   "lt": "pasakiau",
+   "en": "I said / I told",
+   "exampleEn": "I told you so yesterday.",
+   "hi": "मैंने कहा / बताया",
+   "pa": "ਮੈਂ ਕਿਹਾ (main kiha)",
+   "say": "पसक्याउ | pa-sa-KYOW",
+   "anchor": "pasakė = he said → pasakiau = I said. 'Aš tau pasakiau!' = 'maine kaha tha na!' — mom's favourite line.",
+   "root": "",
+   "phraseLt": "Aš tau pasakiau!",
+   "phraseEn": "I told you!",
+   "grammar": "pasakyti (to say, tell) — past tense: 'I said'",
+   "type": "verb",
+   "priority": "Core",
+   "day": 14,
+   "rank": 355,
+   "tip": "",
+   "order": 333
+  },
+  {
+   "id": 356,
+   "lt": "einam",
+   "en": "let's go / we go",
+   "exampleEn": "Let's go, we are late.",
+   "hi": "चलो / हम जाते हैं",
+   "pa": "ਚੱਲੋ (challo)",
+   "say": "ऐइनम | AY-nam",
+   "anchor": "eiti ~ Sanskrit इ (i, to go); einam = 'chalo!' — 'Einam!' when your friend is slow at the door.",
+   "root": "Sanskrit इ (i, to go) — true cognate",
+   "phraseLt": "Einam namo!",
+   "phraseEn": "Let's go home!",
+   "grammar": "eiti (to go) — 'we go', spoken short form of einame; also 'let's go'",
+   "type": "verb",
+   "priority": "Core",
+   "day": 14,
+   "rank": 356,
+   "tip": "Einam! = Let's go! Very common; formal is eikime.",
+   "order": 334
+  },
+  {
+   "id": 357,
+   "lt": "nenori",
+   "en": "don't want / doesn't want (you; he/she/they)",
+   "exampleEn": "He doesn't want to eat now.",
+   "hi": "नहीं चाहता / नहीं चाहते",
+   "pa": "ਨਹੀਂ ਚਾਹੁੰਦਾ (nahin chaunda)",
+   "say": "नैनोरि | ne-NO-ri",
+   "anchor": "noriu = I want → ne-nori = doesn't want. 'Jis nenori arbatos?' — someone refusing chai?! Impossible.",
+   "root": "",
+   "phraseLt": "Jis nenori eiti.",
+   "phraseEn": "He doesn't want to go.",
+   "grammar": "norėti (to want) — 'you don't want' (one person) or 'he/she/they don't want', present",
+   "type": "verb",
+   "priority": "Core",
+   "day": 14,
+   "rank": 357,
+   "tip": "Nenori? = Don't you want? — friendly offer: Nenori kavos?",
+   "order": 335
   },
   {
    "id": 333,
@@ -6638,7 +6738,7 @@
    "day": 14,
    "rank": 333,
    "tip": "",
-   "order": 331
+   "order": 336
   },
   {
    "id": 334,
@@ -6658,7 +6758,7 @@
    "day": 14,
    "rank": 334,
    "tip": "Ačiū visiems! / Labas visiems! = Thanks/hi, everyone — good for team chats.",
-   "order": 332
+   "order": 337
   },
   {
    "id": 335,
@@ -6678,7 +6778,7 @@
    "day": 14,
    "rank": 335,
    "tip": "Ei, vaikai! = Hey, kids! — also used jokingly for a group of adults.",
-   "order": 333
+   "order": 338
   },
   {
    "id": 337,
@@ -6698,7 +6798,7 @@
    "day": 14,
    "rank": 337,
    "tip": "matyti = to see (in general); pamatyti = to catch sight of / go and see.",
-   "order": 334
+   "order": 339
   },
   {
    "id": 339,
@@ -6718,7 +6818,7 @@
    "day": 14,
    "rank": 339,
    "tip": "Vadinasi, ... at the start of a sentence = 'So / that means...' — very common in conversation.",
-   "order": 335
+   "order": 340
   },
   {
    "id": 340,
@@ -6738,7 +6838,7 @@
    "day": 14,
    "rank": 340,
    "tip": "In support chats: 'Dabar turėtų veikti' = It should work now.",
-   "order": 336
+   "order": 341
   },
   {
    "id": 341,
@@ -6758,7 +6858,7 @@
    "day": 14,
    "rank": 341,
    "tip": "vyras = husband (also 'man'); žmona = wife.",
-   "order": 337
+   "order": 342
   },
   {
    "id": 342,
@@ -6778,7 +6878,7 @@
    "day": 14,
    "rank": 342,
    "tip": "Tiesą sakant = to tell the truth / honestly — a common sentence opener.",
-   "order": 338
+   "order": 343
   },
   {
    "id": 345,
@@ -6798,7 +6898,7 @@
    "day": 14,
    "rank": 345,
    "tip": "Nesvarbu = never mind. Svarbu = it's important.",
-   "order": 339
+   "order": 344
   },
   {
    "id": 347,
@@ -6818,7 +6918,7 @@
    "day": 14,
    "rank": 347,
    "tip": "mergaitė = little girl; mergina = young woman; with mano = girlfriend.",
-   "order": 340
+   "order": 345
   },
   {
    "id": 348,
@@ -6838,7 +6938,7 @@
    "day": 14,
    "rank": 348,
    "tip": "Point and say 'Šitą, prašau' in any shop.",
-   "order": 341
+   "order": 346
   },
   {
    "id": 349,
@@ -6858,107 +6958,47 @@
    "day": 14,
    "rank": 349,
    "tip": "Malonu tave matyti = Nice to see you. Matai? = You see?",
-   "order": 342
-  },
-  {
-   "id": 352,
-   "lt": "einu",
-   "en": "I go / I'm going",
-   "exampleEn": "I am going home now.",
-   "hi": "मैं जाता हूँ / जा रहा हूँ",
-   "pa": "ਮੈਂ ਜਾਂਦਾ ਹਾਂ (main jaanda haan)",
-   "say": "ऐइनु | ay-NU",
-   "anchor": "eiti ~ Sanskrit इ (i, to go), एति (eti, he goes). Einu = I go: 'Einu namo' at the end of your shift.",
-   "root": "Sanskrit इ (i, to go), एति (eti, goes) — true cognate",
-   "phraseLt": "Einu namo.",
-   "phraseEn": "I'm going home.",
-   "grammar": "eiti (to go) — 'I go', present",
-   "type": "verb",
-   "priority": "Core",
-   "day": 15,
-   "rank": 352,
-   "tip": "Einu! = I'm coming/going! Einu namo = I'm going home.",
-   "order": 343
-  },
-  {
-   "id": 353,
-   "lt": "būsiu",
-   "en": "I will be",
-   "exampleEn": "I will be home at six.",
-   "hi": "मैं रहूँगा / होऊँगा",
-   "pa": "ਮੈਂ ਹੋਵਾਂਗਾ (main hovaanga)",
-   "say": "बूस्यु | BOO-syu",
-   "anchor": "būti ~ Sanskrit भू (bhū) — think 'bhavishya' = future! Būsiu = I will be.",
-   "root": "Sanskrit भू (bhū, to be) — true cognate",
-   "phraseLt": "Būsiu namie.",
-   "phraseEn": "I'll be home.",
-   "grammar": "būti (to be) — future: 'I will be'",
-   "type": "verb",
-   "priority": "Core",
-   "day": 15,
-   "rank": 353,
-   "tip": "Tuoj būsiu = I'll be there in a moment.",
-   "order": 344
-  },
-  {
-   "id": 355,
-   "lt": "pasakiau",
-   "en": "I said / I told",
-   "exampleEn": "I told you so yesterday.",
-   "hi": "मैंने कहा / बताया",
-   "pa": "ਮੈਂ ਕਿਹਾ (main kiha)",
-   "say": "पसक्याउ | pa-sa-KYOW",
-   "anchor": "pasakė = he said → pasakiau = I said. 'Aš tau pasakiau!' = 'maine kaha tha na!' — mom's favourite line.",
-   "root": "",
-   "phraseLt": "Aš tau pasakiau!",
-   "phraseEn": "I told you!",
-   "grammar": "pasakyti (to say, tell) — past tense: 'I said'",
-   "type": "verb",
-   "priority": "Core",
-   "day": 15,
-   "rank": 355,
-   "tip": "",
-   "order": 345
-  },
-  {
-   "id": 356,
-   "lt": "einam",
-   "en": "let's go / we go",
-   "exampleEn": "Let's go, we are late.",
-   "hi": "चलो / हम जाते हैं",
-   "pa": "ਚੱਲੋ (challo)",
-   "say": "ऐइनम | AY-nam",
-   "anchor": "eiti ~ Sanskrit इ (i, to go); einam = 'chalo!' — 'Einam!' when your friend is slow at the door.",
-   "root": "Sanskrit इ (i, to go) — true cognate",
-   "phraseLt": "Einam namo!",
-   "phraseEn": "Let's go home!",
-   "grammar": "eiti (to go) — 'we go', spoken short form of einame; also 'let's go'",
-   "type": "verb",
-   "priority": "Core",
-   "day": 15,
-   "rank": 356,
-   "tip": "Einam! = Let's go! Very common; formal is eikime.",
-   "order": 346
-  },
-  {
-   "id": 357,
-   "lt": "nenori",
-   "en": "don't want / doesn't want (you; he/she/they)",
-   "exampleEn": "He doesn't want to eat now.",
-   "hi": "नहीं चाहता / नहीं चाहते",
-   "pa": "ਨਹੀਂ ਚਾਹੁੰਦਾ (nahin chaunda)",
-   "say": "नैनोरि | ne-NO-ri",
-   "anchor": "noriu = I want → ne-nori = doesn't want. 'Jis nenori arbatos?' — someone refusing chai?! Impossible.",
-   "root": "",
-   "phraseLt": "Jis nenori eiti.",
-   "phraseEn": "He doesn't want to go.",
-   "grammar": "norėti (to want) — 'you don't want' (one person) or 'he/she/they don't want', present",
-   "type": "verb",
-   "priority": "Core",
-   "day": 15,
-   "rank": 357,
-   "tip": "Nenori? = Don't you want? — friendly offer: Nenori kavos?",
    "order": 347
+  },
+  {
+   "id": 351,
+   "lt": "tikra",
+   "en": "real / true / sure (feminine)",
+   "exampleEn": "This is a true story.",
+   "hi": "असली / सच्चा",
+   "pa": "ਅਸਲੀ / ਸੱਚੀ (asli / sachchi)",
+   "say": "तिक्रा | tik-RA",
+   "anchor": "tikras = real — sounds like 'ठीक' (theek): tikra = theek-theek, the real deal.",
+   "root": "",
+   "phraseLt": "Tai tikra istorija.",
+   "phraseEn": "It's a true story.",
+   "grammar": "tikras (real, true) — feminine form",
+   "type": "adjective",
+   "priority": "Useful",
+   "day": 14,
+   "rank": 351,
+   "tip": "Ar tikrai? = Really? (from the same word).",
+   "order": 348
+  },
+  {
+   "id": 354,
+   "lt": "vaikas",
+   "en": "child / kid",
+   "exampleEn": "The child is sleeping now.",
+   "hi": "बच्चा",
+   "pa": "ਬੱਚਾ (bachcha)",
+   "say": "वैकस | VAI-kas",
+   "anchor": "VAI-kas — sounds like 'why-kas?': the child who asks 'why?' about everything.",
+   "root": "",
+   "phraseLt": "Vaikas miega.",
+   "phraseEn": "The child is sleeping.",
+   "grammar": "base form",
+   "type": "noun",
+   "priority": "Useful",
+   "day": 14,
+   "rank": 354,
+   "tip": "vaikas = child; vaikai = children; vaikinas = guy/young man (not a child!).",
+   "order": 349
   },
   {
    "id": 360,
@@ -6978,7 +7018,7 @@
    "day": 15,
    "rank": 360,
    "tip": "Gal galite...? = Could you...? 'Gal galite kalbėti lėčiau?' = Could you speak slower?",
-   "order": 348
+   "order": 350
   },
   {
    "id": 361,
@@ -6998,7 +7038,7 @@
    "day": 15,
    "rank": 361,
    "tip": "Ką tu kalbi? = What are you talking about? (surprised/annoyed).",
-   "order": 349
+   "order": 351
   },
   {
    "id": 366,
@@ -7018,7 +7058,7 @@
    "day": 15,
    "rank": 366,
    "tip": "Kaip sekasi? — Gerai / Neblogai / Gana gerai. The standard 'how are you'.",
-   "order": 350
+   "order": 352
   },
   {
    "id": 369,
@@ -7038,7 +7078,7 @@
    "day": 15,
    "rank": 369,
    "tip": "Manau, kad... = I think that...; Nemanau = I don't think so.",
-   "order": 351
+   "order": 353
   },
   {
    "id": 372,
@@ -7058,46 +7098,6 @@
    "day": 15,
    "rank": 372,
    "tip": "Sveikas (to a man), sveika (to a woman), sveiki (group/polite). Į sveikatą! = Cheers / bless you.",
-   "order": 352
-  },
-  {
-   "id": 351,
-   "lt": "tikra",
-   "en": "real / true / sure (feminine)",
-   "exampleEn": "This is a true story.",
-   "hi": "असली / सच्चा",
-   "pa": "ਅਸਲੀ / ਸੱਚੀ (asli / sachchi)",
-   "say": "तिक्रा | tik-RA",
-   "anchor": "tikras = real — sounds like 'ठीक' (theek): tikra = theek-theek, the real deal.",
-   "root": "",
-   "phraseLt": "Tai tikra istorija.",
-   "phraseEn": "It's a true story.",
-   "grammar": "tikras (real, true) — feminine form",
-   "type": "adjective",
-   "priority": "Useful",
-   "day": 15,
-   "rank": 351,
-   "tip": "Ar tikrai? = Really? (from the same word).",
-   "order": 353
-  },
-  {
-   "id": 354,
-   "lt": "vaikas",
-   "en": "child / kid",
-   "exampleEn": "The child is sleeping now.",
-   "hi": "बच्चा",
-   "pa": "ਬੱਚਾ (bachcha)",
-   "say": "वैकस | VAI-kas",
-   "anchor": "VAI-kas — sounds like 'why-kas?': the child who asks 'why?' about everything.",
-   "root": "",
-   "phraseLt": "Vaikas miega.",
-   "phraseEn": "The child is sleeping.",
-   "grammar": "base form",
-   "type": "noun",
-   "priority": "Useful",
-   "day": 15,
-   "rank": 354,
-   "tip": "vaikas = child; vaikai = children; vaikinas = guy/young man (not a child!).",
    "order": 354
   },
   {
@@ -7361,6 +7361,146 @@
    "order": 367
   },
   {
+   "id": 376,
+   "lt": "abu",
+   "en": "both (masc.)",
+   "exampleEn": "We both like cricket.",
+   "hi": "दोनों",
+   "pa": "ਦੋਵੇਂ (dovein)",
+   "say": "अबु | a-BU",
+   "anchor": "abu ~ Sanskrit उभौ (ubhau, both) — as in 'ubhay'. Also sounds like Abu, Aladdin's monkey — picture two of him.",
+   "root": "Sanskrit उभौ (ubhau, both) — true cognate",
+   "phraseLt": "Mes abu čia.",
+   "phraseEn": "We're both here.",
+   "grammar": "base form (masculine; feminine abi)",
+   "type": "pronoun",
+   "priority": "Useful",
+   "day": 15,
+   "rank": 376,
+   "tip": "abu (masc./mixed), abi (fem.): abi merginos.",
+   "order": 368
+  },
+  {
+   "id": 377,
+   "lt": "tokie",
+   "en": "such / like that (masc. plural)",
+   "exampleEn": "People like that are rare.",
+   "hi": "ऐसे",
+   "pa": "ਇਹੋ ਜਿਹੇ (iho jihe)",
+   "say": "तोकिए | to-KIE",
+   "anchor": "toks = such; tokie = 'aise log' — 'Tokie jau mes' = that's just how we are.",
+   "root": "",
+   "phraseLt": "Tokie žmonės reti.",
+   "phraseEn": "Such people are rare.",
+   "grammar": "toks (such) — masculine plural",
+   "type": "pronoun",
+   "priority": "Useful",
+   "day": 15,
+   "rank": 377,
+   "tip": "toks (m), tokia (f), tokie (m pl), tokios (f pl).",
+   "order": 369
+  },
+  {
+   "id": 379,
+   "lt": "būtent",
+   "en": "exactly / precisely / namely",
+   "exampleEn": "Exactly, that is what I said.",
+   "hi": "बिलकुल / ठीक यही",
+   "pa": "ਬਿਲਕੁਲ (bilkul)",
+   "say": "बूतैन्त | BOO-tent",
+   "anchor": "BŪ-tent — sounds like 'boot-tent': exactly the tent you need for boots. 'Būtent!' = 'bilkul!'",
+   "root": "",
+   "phraseLt": "Būtent!",
+   "phraseEn": "Exactly!",
+   "grammar": "base form",
+   "type": "particle",
+   "priority": "Useful",
+   "day": 15,
+   "rank": 379,
+   "tip": "Būtent! alone = Exactly! — great reply in conversation.",
+   "order": 370
+  },
+  {
+   "id": 380,
+   "lt": "tų",
+   "en": "of those",
+   "exampleEn": "I am not afraid of those people.",
+   "hi": "उन (का/की)",
+   "pa": "ਉਹਨਾਂ ਦੇ (uhna de)",
+   "say": "तू | TOO",
+   "anchor": "tas = that → tų = 'of those', like 'unka'. Sounds like Hindi 'तू' but means 'of those'!",
+   "root": "Sanskrit तद् (tad, that) — true cognate (via tas)",
+   "phraseLt": "Nebijok tų žmonių.",
+   "phraseEn": "Don't fear those people.",
+   "grammar": "tas/ta (that) — 'of those' (plural)",
+   "type": "pronoun",
+   "priority": "Useful",
+   "day": 15,
+   "rank": 380,
+   "tip": "ų is a long 'oo': tų sounds like 'too'.",
+   "order": 371
+  },
+  {
+   "id": 381,
+   "lt": "kokį",
+   "en": "what kind of / which (object, masc.)",
+   "exampleEn": "What kind of tea do you want?",
+   "hi": "कैसा / कौन सा",
+   "pa": "ਕਿਹੜਾ / ਕਿਹੋ ਜਿਹਾ (kehra / kiho jeha)",
+   "say": "कोकी | KO-kee",
+   "anchor": "koks = what kind — from the same question stem as Sanskrit क- and Hindi कौन/कैसा. Kokį? = 'kaun sa?'",
+   "root": "Sanskrit क- (ka-, who/what question stem) — true cognate",
+   "phraseLt": "Kokį filmą žiūri?",
+   "phraseEn": "What film are you watching?",
+   "grammar": "koks (what kind) — object form, masculine",
+   "type": "question word",
+   "priority": "Useful",
+   "day": 15,
+   "rank": 381,
+   "tip": "Kokį nori? = Which one do you want? (masculine noun).",
+   "order": 372
+  },
+  {
+   "id": 382,
+   "lt": "pasikalbėti",
+   "en": "to have a talk / to chat",
+   "exampleEn": "Can we talk for a minute?",
+   "hi": "बात करना",
+   "pa": "ਗੱਲ ਕਰਨੀ (gall karni)",
+   "say": "पसिकल्बेति | pa-si-kal-BAY-ti",
+   "anchor": "kalba = language → pasikalbėti = 'baat kar lena'. 'Reikia pasikalbėti' — the scary flatmate message.",
+   "root": "",
+   "phraseLt": "Reikia pasikalbėti.",
+   "phraseEn": "We need to talk.",
+   "grammar": "base form (from kalbėti, to speak)",
+   "type": "verb",
+   "priority": "Useful",
+   "day": 15,
+   "rank": 382,
+   "tip": "Reikia pasikalbėti = We need to talk (sounds serious, like in English).",
+   "order": 373
+  },
+  {
+   "id": 383,
+   "lt": "mašiną",
+   "en": "car (object form)",
+   "exampleEn": "I want to buy a car.",
+   "hi": "गाड़ी",
+   "pa": "ਗੱਡੀ (gaddi)",
+   "say": "मशिना | ma-SHI-na",
+   "anchor": "mašina = machine → car! Like calling your gaadi a 'machine'. Mašiną as object: 'Turiu mašiną.'",
+   "root": "Loan via Russian машина (mashina, car/machine), ultimately Latin machina",
+   "phraseLt": "Turiu mašiną.",
+   "phraseEn": "I have a car.",
+   "grammar": "mašina (car, machine) — object form",
+   "type": "noun",
+   "priority": "Useful",
+   "day": 15,
+   "rank": 383,
+   "tip": "Colloquial: mašina = car; skalbimo mašina = washing machine.",
+   "order": 374
+  },
+  {
    "id": 385,
    "lt": "padėk",
    "en": "help! / put (it) down (to one person)",
@@ -7378,7 +7518,7 @@
    "day": 16,
    "rank": 385,
    "tip": "Same verb = help and put: Padėk man = help me; Padėk ant stalo = put it on the table.",
-   "order": 368
+   "order": 375
   },
   {
    "id": 386,
@@ -7398,7 +7538,7 @@
    "day": 16,
    "rank": 386,
    "tip": "Neblogai = not bad (a common answer to Kaip sekasi?).",
-   "order": 369
+   "order": 376
   },
   {
    "id": 389,
@@ -7418,147 +7558,47 @@
    "day": 16,
    "rank": 389,
    "tip": "Needs a negative verb too: Niekad nebuvau = I've never been.",
-   "order": 370
-  },
-  {
-   "id": 376,
-   "lt": "abu",
-   "en": "both (masc.)",
-   "exampleEn": "We both like cricket.",
-   "hi": "दोनों",
-   "pa": "ਦੋਵੇਂ (dovein)",
-   "say": "अबु | a-BU",
-   "anchor": "abu ~ Sanskrit उभौ (ubhau, both) — as in 'ubhay'. Also sounds like Abu, Aladdin's monkey — picture two of him.",
-   "root": "Sanskrit उभौ (ubhau, both) — true cognate",
-   "phraseLt": "Mes abu čia.",
-   "phraseEn": "We're both here.",
-   "grammar": "base form (masculine; feminine abi)",
-   "type": "pronoun",
-   "priority": "Useful",
-   "day": 16,
-   "rank": 376,
-   "tip": "abu (masc./mixed), abi (fem.): abi merginos.",
-   "order": 371
-  },
-  {
-   "id": 377,
-   "lt": "tokie",
-   "en": "such / like that (masc. plural)",
-   "exampleEn": "People like that are rare.",
-   "hi": "ऐसे",
-   "pa": "ਇਹੋ ਜਿਹੇ (iho jihe)",
-   "say": "तोकिए | to-KIE",
-   "anchor": "toks = such; tokie = 'aise log' — 'Tokie jau mes' = that's just how we are.",
-   "root": "",
-   "phraseLt": "Tokie žmonės reti.",
-   "phraseEn": "Such people are rare.",
-   "grammar": "toks (such) — masculine plural",
-   "type": "pronoun",
-   "priority": "Useful",
-   "day": 16,
-   "rank": 377,
-   "tip": "toks (m), tokia (f), tokie (m pl), tokios (f pl).",
-   "order": 372
-  },
-  {
-   "id": 379,
-   "lt": "būtent",
-   "en": "exactly / precisely / namely",
-   "exampleEn": "Exactly, that is what I said.",
-   "hi": "बिलकुल / ठीक यही",
-   "pa": "ਬਿਲਕੁਲ (bilkul)",
-   "say": "बूतैन्त | BOO-tent",
-   "anchor": "BŪ-tent — sounds like 'boot-tent': exactly the tent you need for boots. 'Būtent!' = 'bilkul!'",
-   "root": "",
-   "phraseLt": "Būtent!",
-   "phraseEn": "Exactly!",
-   "grammar": "base form",
-   "type": "particle",
-   "priority": "Useful",
-   "day": 16,
-   "rank": 379,
-   "tip": "Būtent! alone = Exactly! — great reply in conversation.",
-   "order": 373
-  },
-  {
-   "id": 380,
-   "lt": "tų",
-   "en": "of those",
-   "exampleEn": "I am not afraid of those people.",
-   "hi": "उन (का/की)",
-   "pa": "ਉਹਨਾਂ ਦੇ (uhna de)",
-   "say": "तू | TOO",
-   "anchor": "tas = that → tų = 'of those', like 'unka'. Sounds like Hindi 'तू' but means 'of those'!",
-   "root": "Sanskrit तद् (tad, that) — true cognate (via tas)",
-   "phraseLt": "Nebijok tų žmonių.",
-   "phraseEn": "Don't fear those people.",
-   "grammar": "tas/ta (that) — 'of those' (plural)",
-   "type": "pronoun",
-   "priority": "Useful",
-   "day": 16,
-   "rank": 380,
-   "tip": "ų is a long 'oo': tų sounds like 'too'.",
-   "order": 374
-  },
-  {
-   "id": 381,
-   "lt": "kokį",
-   "en": "what kind of / which (object, masc.)",
-   "exampleEn": "What kind of tea do you want?",
-   "hi": "कैसा / कौन सा",
-   "pa": "ਕਿਹੜਾ / ਕਿਹੋ ਜਿਹਾ (kehra / kiho jeha)",
-   "say": "कोकी | KO-kee",
-   "anchor": "koks = what kind — from the same question stem as Sanskrit क- and Hindi कौन/कैसा. Kokį? = 'kaun sa?'",
-   "root": "Sanskrit क- (ka-, who/what question stem) — true cognate",
-   "phraseLt": "Kokį filmą žiūri?",
-   "phraseEn": "What film are you watching?",
-   "grammar": "koks (what kind) — object form, masculine",
-   "type": "question word",
-   "priority": "Useful",
-   "day": 16,
-   "rank": 381,
-   "tip": "Kokį nori? = Which one do you want? (masculine noun).",
-   "order": 375
-  },
-  {
-   "id": 382,
-   "lt": "pasikalbėti",
-   "en": "to have a talk / to chat",
-   "exampleEn": "Can we talk for a minute?",
-   "hi": "बात करना",
-   "pa": "ਗੱਲ ਕਰਨੀ (gall karni)",
-   "say": "पसिकल्बेति | pa-si-kal-BAY-ti",
-   "anchor": "kalba = language → pasikalbėti = 'baat kar lena'. 'Reikia pasikalbėti' — the scary flatmate message.",
-   "root": "",
-   "phraseLt": "Reikia pasikalbėti.",
-   "phraseEn": "We need to talk.",
-   "grammar": "base form (from kalbėti, to speak)",
-   "type": "verb",
-   "priority": "Useful",
-   "day": 16,
-   "rank": 382,
-   "tip": "Reikia pasikalbėti = We need to talk (sounds serious, like in English).",
-   "order": 376
-  },
-  {
-   "id": 383,
-   "lt": "mašiną",
-   "en": "car (object form)",
-   "exampleEn": "I want to buy a car.",
-   "hi": "गाड़ी",
-   "pa": "ਗੱਡੀ (gaddi)",
-   "say": "मशिना | ma-SHI-na",
-   "anchor": "mašina = machine → car! Like calling your gaadi a 'machine'. Mašiną as object: 'Turiu mašiną.'",
-   "root": "Loan via Russian машина (mashina, car/machine), ultimately Latin machina",
-   "phraseLt": "Turiu mašiną.",
-   "phraseEn": "I have a car.",
-   "grammar": "mašina (car, machine) — object form",
-   "type": "noun",
-   "priority": "Useful",
-   "day": 16,
-   "rank": 383,
-   "tip": "Colloquial: mašina = car; skalbimo mašina = washing machine.",
    "order": 377
+  },
+  {
+   "id": 404,
+   "lt": "negalima",
+   "en": "not allowed / you can't",
+   "exampleEn": "You can't smoke here.",
+   "hi": "मना है / नहीं कर सकते",
+   "pa": "ਮਨ੍ਹਾ ਹੈ (manha hai)",
+   "say": "नैगालिमा | ne-GA-li-ma",
+   "anchor": "ne = 'na' (real cognate) + galima 'possible' → na-possible = not allowed. Seen on every Vilnius sign.",
+   "root": "ne- ~ Sanskrit न (na, not) — true cognate",
+   "phraseLt": "Čia rūkyti negalima.",
+   "phraseEn": "No smoking here.",
+   "grammar": "galima (allowed, possible) with ne- 'not'",
+   "type": "adverb",
+   "priority": "Core",
+   "day": 16,
+   "rank": 404,
+   "tip": "On signs: Įeiti negalima = No entry. Galima? = May I?",
+   "order": 378
+  },
+  {
+   "id": 405,
+   "lt": "vardu",
+   "en": "by name / named",
+   "exampleEn": "A man named Jonas called.",
+   "hi": "नाम से / नाम का",
+   "pa": "ਨਾਂ ਨਾਲ (naan naal)",
+   "say": "वर्दु | var-DU",
+   "anchor": "vardas is a real cousin of English 'word' — your name is your word. 'Kuo tu vardu?' = 'Tumhara naam kya hai?'",
+   "root": "",
+   "phraseLt": "Kuo tu vardu?",
+   "phraseEn": "What's your name?",
+   "grammar": "vardas (name) — 'by/with' form",
+   "type": "noun",
+   "priority": "Core",
+   "day": 16,
+   "rank": 405,
+   "tip": "Kuo tu vardu? = What's your name? Answer: Mano vardas Jitesh.",
+   "order": 379
   },
   {
    "id": 384,
@@ -7578,7 +7618,7 @@
    "day": 16,
    "rank": 384,
    "tip": "Kiek liko? = How much is left?",
-   "order": 378
+   "order": 380
   },
   {
    "id": 387,
@@ -7598,7 +7638,7 @@
    "day": 16,
    "rank": 387,
    "tip": "Būk geras / Būk gera = Please (literally 'be good') to a friend.",
-   "order": 379
+   "order": 381
   },
   {
    "id": 388,
@@ -7618,7 +7658,7 @@
    "day": 16,
    "rank": 388,
    "tip": "Vyrai! = Guys! — a common way to address a group of men.",
-   "order": 380
+   "order": 382
   },
   {
    "id": 390,
@@ -7638,7 +7678,7 @@
    "day": 16,
    "rank": 390,
    "tip": "Toks gyvenimas = That's life — the Lithuanian shrug.",
-   "order": 381
+   "order": 383
   },
   {
    "id": 391,
@@ -7658,7 +7698,7 @@
    "day": 16,
    "rank": 391,
    "tip": "Gali būt = Maybe / could be — very common in speech.",
-   "order": 382
+   "order": 384
   },
   {
    "id": 392,
@@ -7678,7 +7718,7 @@
    "day": 16,
    "rank": 392,
    "tip": "Tu teisus (to a man), tu teisi (to a woman), jūs teisūs (polite).",
-   "order": 383
+   "order": 385
   },
   {
    "id": 393,
@@ -7698,7 +7738,7 @@
    "day": 16,
    "rank": 393,
    "tip": "",
-   "order": 384
+   "order": 386
   },
   {
    "id": 394,
@@ -7718,7 +7758,7 @@
    "day": 16,
    "rank": 394,
    "tip": "Girdėjau, kad... = I heard that... Negirdėjau = I didn't hear.",
-   "order": 385
+   "order": 387
   },
   {
    "id": 395,
@@ -7738,7 +7778,7 @@
    "day": 16,
    "rank": 395,
    "tip": "laukti takes the 'of' form: laukia autobuso = waits for the bus. Laukiu! = I'm waiting!",
-   "order": 386
+   "order": 388
   },
   {
    "id": 396,
@@ -7758,7 +7798,7 @@
    "day": 16,
    "rank": 396,
    "tip": "Vos ne vos = just barely; vos tik = as soon as.",
-   "order": 387
+   "order": 389
   },
   {
    "id": 397,
@@ -7778,7 +7818,7 @@
    "day": 16,
    "rank": 397,
    "tip": "Ranka = both hand and arm. Rankas aukštyn! = Hands up!",
-   "order": 388
+   "order": 390
   },
   {
    "id": 398,
@@ -7798,7 +7838,7 @@
    "day": 16,
    "rank": 398,
    "tip": "Pirma = first (adverb); pirmadienis = Monday (the 'first day').",
-   "order": 389
+   "order": 391
   },
   {
    "id": 399,
@@ -7818,7 +7858,7 @@
    "day": 16,
    "rank": 399,
    "tip": "Man skauda galvą = I have a headache. Same pattern: skauda pilvą = stomach ache.",
-   "order": 390
+   "order": 392
   },
   {
    "id": 400,
@@ -7838,47 +7878,127 @@
    "day": 16,
    "rank": 400,
    "tip": "Man gaila = I'm sorry (sympathy); for apologies use atsiprašau.",
-   "order": 391
-  },
-  {
-   "id": 404,
-   "lt": "negalima",
-   "en": "not allowed / you can't",
-   "exampleEn": "You can't smoke here.",
-   "hi": "मना है / नहीं कर सकते",
-   "pa": "ਮਨ੍ਹਾ ਹੈ (manha hai)",
-   "say": "नैगालिमा | ne-GA-li-ma",
-   "anchor": "ne = 'na' (real cognate) + galima 'possible' → na-possible = not allowed. Seen on every Vilnius sign.",
-   "root": "ne- ~ Sanskrit न (na, not) — true cognate",
-   "phraseLt": "Čia rūkyti negalima.",
-   "phraseEn": "No smoking here.",
-   "grammar": "galima (allowed, possible) with ne- 'not'",
-   "type": "adverb",
-   "priority": "Core",
-   "day": 17,
-   "rank": 404,
-   "tip": "On signs: Įeiti negalima = No entry. Galima? = May I?",
-   "order": 392
-  },
-  {
-   "id": 405,
-   "lt": "vardu",
-   "en": "by name / named",
-   "exampleEn": "A man named Jonas called.",
-   "hi": "नाम से / नाम का",
-   "pa": "ਨਾਂ ਨਾਲ (naan naal)",
-   "say": "वर्दु | var-DU",
-   "anchor": "vardas is a real cousin of English 'word' — your name is your word. 'Kuo tu vardu?' = 'Tumhara naam kya hai?'",
-   "root": "",
-   "phraseLt": "Kuo tu vardu?",
-   "phraseEn": "What's your name?",
-   "grammar": "vardas (name) — 'by/with' form",
-   "type": "noun",
-   "priority": "Core",
-   "day": 17,
-   "rank": 405,
-   "tip": "Kuo tu vardu? = What's your name? Answer: Mano vardas Jitesh.",
    "order": 393
+  },
+  {
+   "id": 401,
+   "lt": "kita",
+   "en": "other / another (feminine)",
+   "exampleEn": "I want the other one.",
+   "hi": "दूसरी / अन्य",
+   "pa": "ਦੂਜੀ (dooji)",
+   "say": "किता | ki-TA",
+   "anchor": "Sounds like 'kitab' without the b — 'Another kitab, please!' Kita = the other one.",
+   "root": "",
+   "phraseLt": "Tai kita istorija.",
+   "phraseEn": "That's another story.",
+   "grammar": "kitas (other) — feminine form",
+   "type": "adjective",
+   "priority": "Useful",
+   "day": 16,
+   "rank": 401,
+   "tip": "Kita savaitė = next week; kitą kartą = next time.",
+   "order": 394
+  },
+  {
+   "id": 402,
+   "lt": "padarei",
+   "en": "you did / you made",
+   "exampleEn": "What did you do?",
+   "hi": "तुमने किया",
+   "pa": "ਤੂੰ ਕੀਤਾ (tu keeta)",
+   "say": "पदरैइ | pa-da-REI",
+   "anchor": "Sounds like 'paa, darr gaye?' — Mom shouting 'Ką tu padarei?!' = 'What have you done?!' after you break the chai cup.",
+   "root": "",
+   "phraseLt": "Ką tu padarei?",
+   "phraseEn": "What did you do?",
+   "grammar": "padaryti (to do, make) — past: 'you did'",
+   "type": "verb",
+   "priority": "Useful",
+   "day": 16,
+   "rank": 402,
+   "tip": "In films 'Ką tu padarei?!' usually means 'What have you done?!'",
+   "order": 395
+  },
+  {
+   "id": 403,
+   "lt": "mieloji",
+   "en": "darling / dear (to a woman)",
+   "exampleEn": "Good morning, my darling.",
+   "hi": "प्रिये / जानू",
+   "pa": "ਮੇਰੀ ਜਾਨ (meri jaan)",
+   "say": "मिएलोयी | mie-LO-yi",
+   "anchor": "Sounds like 'meri love-ji' — every film husband calls his wife 'mieloji'.",
+   "root": "",
+   "phraseLt": "Labas rytas, mieloji.",
+   "phraseEn": "Good morning, darling.",
+   "grammar": "mielas (dear) — feminine 'the dear one', used to call a woman",
+   "type": "adjective",
+   "priority": "Useful",
+   "day": 16,
+   "rank": 403,
+   "tip": "To a man: mielasis. Miela also = nice/sweet: Labai miela! (So sweet!)",
+   "order": 396
+  },
+  {
+   "id": 406,
+   "lt": "kurią",
+   "en": "which / that / whom (feminine, object)",
+   "exampleEn": "Which one do you want?",
+   "hi": "कौन-सी (को) / जिसे",
+   "pa": "ਕਿਹੜੀ ਨੂੰ (kihri nu)",
+   "say": "कुरिआ | ku-RIA",
+   "anchor": "kur-/kas = 'who/which' family, like Sanskrit 'kaḥ'. Kurią? = 'kaun si?' pointing at a cake in a bakery.",
+   "root": "Same pronoun family as Sanskrit कः (kaḥ, who) — true cognate",
+   "phraseLt": "Kurią nori?",
+   "phraseEn": "Which one do you want?",
+   "grammar": "kuris/kuri (which, who) — feminine object form",
+   "type": "pronoun",
+   "priority": "Useful",
+   "day": 16,
+   "rank": 406,
+   "tip": "Changes by gender and case: kuris, kuri, kurį, kurią.",
+   "order": 397
+  },
+  {
+   "id": 407,
+   "lt": "pro",
+   "en": "through / past",
+   "exampleEn": "Look through the window.",
+   "hi": "से होकर / के पार",
+   "pa": "ਵਿਚੋਂ ਦੀ (vichon di)",
+   "say": "प्रो | PRO",
+   "anchor": "pro ~ Sanskrit 'pra' (forward), as in 'pravesh' — moving forward through a door.",
+   "root": "Sanskrit प्र (pra, forward) — true cognate",
+   "phraseLt": "Pro langą.",
+   "phraseEn": "Through the window.",
+   "grammar": "base form (takes object form)",
+   "type": "preposition",
+   "priority": "Useful",
+   "day": 16,
+   "rank": 407,
+   "tip": "Pro duris = through the door; pro šalį = past, by.",
+   "order": 398
+  },
+  {
+   "id": 408,
+   "lt": "minučių",
+   "en": "minutes (of minutes)",
+   "exampleEn": "Wait five minutes, please.",
+   "hi": "मिनटों (का)",
+   "pa": "ਮਿੰਟਾਂ (mintaan)",
+   "say": "मिनुच्यू | mi-NU-chiu",
+   "anchor": "Just 'minute' + the 'of many' ending -ių. Bus app: 'Dešimt minučių' — ten minutes, enough time for chai.",
+   "root": "International minute (Latin minuta) — loan",
+   "phraseLt": "Dešimt minučių.",
+   "phraseEn": "Ten minutes.",
+   "grammar": "minutė (minute) — 'of' plural",
+   "type": "noun",
+   "priority": "Useful",
+   "day": 16,
+   "rank": 408,
+   "tip": "With 10, 20, 100 use minučių; with 2–9 use minutės.",
+   "order": 399
   },
   {
    "id": 409,
@@ -7898,7 +8018,7 @@
    "day": 17,
    "rank": 409,
    "tip": "Polite 'you' form — use with strangers, older people, shop staff.",
-   "order": 394
+   "order": 400
   },
   {
    "id": 410,
@@ -7918,7 +8038,7 @@
    "day": 17,
    "rank": 410,
    "tip": "Tuoj grįšiu = I'll be right back. Grįžtu = I'm coming back.",
-   "order": 395
+   "order": 401
   },
   {
    "id": 412,
@@ -7938,7 +8058,7 @@
    "day": 17,
    "rank": 412,
    "tip": "Gero vakaro / Geros dienos / Geros kelionės — standard goodbyes.",
-   "order": 396
+   "order": 402
   },
   {
    "id": 413,
@@ -7958,7 +8078,7 @@
    "day": 17,
    "rank": 413,
    "tip": "Geros dienos! = said when leaving a shop. Laba diena = hello.",
-   "order": 397
+   "order": 403
   },
   {
    "id": 414,
@@ -7978,7 +8098,7 @@
    "day": 17,
    "rank": 414,
    "tip": "Waiters ask: Ko norite? or Ką norėtumėte? (What would you like?)",
-   "order": 398
+   "order": 404
   },
   {
    "id": 416,
@@ -7998,7 +8118,7 @@
    "day": 17,
    "rank": 416,
    "tip": "Atleisk = casual. Atleisti also = to fire someone from a job.",
-   "order": 399
+   "order": 405
   },
   {
    "id": 419,
@@ -8018,7 +8138,7 @@
    "day": 17,
    "rank": 419,
    "tip": "Polite form: Nesijaudinkite.",
-   "order": 400
+   "order": 406
   },
   {
    "id": 422,
@@ -8038,127 +8158,27 @@
    "day": 17,
    "rank": 422,
    "tip": "Labas rytas = good morning. Ryte = in the morning; rytoj = tomorrow.",
-   "order": 401
-  },
-  {
-   "id": 401,
-   "lt": "kita",
-   "en": "other / another (feminine)",
-   "exampleEn": "I want the other one.",
-   "hi": "दूसरी / अन्य",
-   "pa": "ਦੂਜੀ (dooji)",
-   "say": "किता | ki-TA",
-   "anchor": "Sounds like 'kitab' without the b — 'Another kitab, please!' Kita = the other one.",
-   "root": "",
-   "phraseLt": "Tai kita istorija.",
-   "phraseEn": "That's another story.",
-   "grammar": "kitas (other) — feminine form",
-   "type": "adjective",
-   "priority": "Useful",
-   "day": 17,
-   "rank": 401,
-   "tip": "Kita savaitė = next week; kitą kartą = next time.",
-   "order": 402
-  },
-  {
-   "id": 402,
-   "lt": "padarei",
-   "en": "you did / you made",
-   "exampleEn": "What did you do?",
-   "hi": "तुमने किया",
-   "pa": "ਤੂੰ ਕੀਤਾ (tu keeta)",
-   "say": "पदरैइ | pa-da-REI",
-   "anchor": "Sounds like 'paa, darr gaye?' — Mom shouting 'Ką tu padarei?!' = 'What have you done?!' after you break the chai cup.",
-   "root": "",
-   "phraseLt": "Ką tu padarei?",
-   "phraseEn": "What did you do?",
-   "grammar": "padaryti (to do, make) — past: 'you did'",
-   "type": "verb",
-   "priority": "Useful",
-   "day": 17,
-   "rank": 402,
-   "tip": "In films 'Ką tu padarei?!' usually means 'What have you done?!'",
-   "order": 403
-  },
-  {
-   "id": 403,
-   "lt": "mieloji",
-   "en": "darling / dear (to a woman)",
-   "exampleEn": "Good morning, my darling.",
-   "hi": "प्रिये / जानू",
-   "pa": "ਮੇਰੀ ਜਾਨ (meri jaan)",
-   "say": "मिएलोयी | mie-LO-yi",
-   "anchor": "Sounds like 'meri love-ji' — every film husband calls his wife 'mieloji'.",
-   "root": "",
-   "phraseLt": "Labas rytas, mieloji.",
-   "phraseEn": "Good morning, darling.",
-   "grammar": "mielas (dear) — feminine 'the dear one', used to call a woman",
-   "type": "adjective",
-   "priority": "Useful",
-   "day": 17,
-   "rank": 403,
-   "tip": "To a man: mielasis. Miela also = nice/sweet: Labai miela! (So sweet!)",
-   "order": 404
-  },
-  {
-   "id": 406,
-   "lt": "kurią",
-   "en": "which / that / whom (feminine, object)",
-   "exampleEn": "Which one do you want?",
-   "hi": "कौन-सी (को) / जिसे",
-   "pa": "ਕਿਹੜੀ ਨੂੰ (kihri nu)",
-   "say": "कुरिआ | ku-RIA",
-   "anchor": "kur-/kas = 'who/which' family, like Sanskrit 'kaḥ'. Kurią? = 'kaun si?' pointing at a cake in a bakery.",
-   "root": "Same pronoun family as Sanskrit कः (kaḥ, who) — true cognate",
-   "phraseLt": "Kurią nori?",
-   "phraseEn": "Which one do you want?",
-   "grammar": "kuris/kuri (which, who) — feminine object form",
-   "type": "pronoun",
-   "priority": "Useful",
-   "day": 17,
-   "rank": 406,
-   "tip": "Changes by gender and case: kuris, kuri, kurį, kurią.",
-   "order": 405
-  },
-  {
-   "id": 407,
-   "lt": "pro",
-   "en": "through / past",
-   "exampleEn": "Look through the window.",
-   "hi": "से होकर / के पार",
-   "pa": "ਵਿਚੋਂ ਦੀ (vichon di)",
-   "say": "प्रो | PRO",
-   "anchor": "pro ~ Sanskrit 'pra' (forward), as in 'pravesh' — moving forward through a door.",
-   "root": "Sanskrit प्र (pra, forward) — true cognate",
-   "phraseLt": "Pro langą.",
-   "phraseEn": "Through the window.",
-   "grammar": "base form (takes object form)",
-   "type": "preposition",
-   "priority": "Useful",
-   "day": 17,
-   "rank": 407,
-   "tip": "Pro duris = through the door; pro šalį = past, by.",
-   "order": 406
-  },
-  {
-   "id": 408,
-   "lt": "minučių",
-   "en": "minutes (of minutes)",
-   "exampleEn": "Wait five minutes, please.",
-   "hi": "मिनटों (का)",
-   "pa": "ਮਿੰਟਾਂ (mintaan)",
-   "say": "मिनुच्यू | mi-NU-chiu",
-   "anchor": "Just 'minute' + the 'of many' ending -ių. Bus app: 'Dešimt minučių' — ten minutes, enough time for chai.",
-   "root": "International minute (Latin minuta) — loan",
-   "phraseLt": "Dešimt minučių.",
-   "phraseEn": "Ten minutes.",
-   "grammar": "minutė (minute) — 'of' plural",
-   "type": "noun",
-   "priority": "Useful",
-   "day": 17,
-   "rank": 408,
-   "tip": "With 10, 20, 100 use minučių; with 2–9 use minutės.",
    "order": 407
+  },
+  {
+   "id": 434,
+   "lt": "eina",
+   "en": "goes / is going / walks",
+   "exampleEn": "She goes to work by bus.",
+   "hi": "जाता है / जाती है",
+   "pa": "ਜਾਂਦਾ ਹੈ (jaanda hai)",
+   "say": "ऐइना | EI-na",
+   "anchor": "eiti ~ Sanskrit 'i / eti' (goes) — real cousins. Eina = 'jaata hai'.",
+   "root": "Sanskrit इ / एति (i / eti, to go / goes) — true cognate",
+   "phraseLt": "Jis eina namo.",
+   "phraseEn": "He's going home.",
+   "grammar": "eiti (to go) — he/she/it/they go, present",
+   "type": "verb",
+   "priority": "Core",
+   "day": 17,
+   "rank": 434,
+   "tip": "Eina! also = OK, deal / let's go.",
+   "order": 408
   },
   {
    "id": 411,
@@ -8178,7 +8198,7 @@
    "day": 17,
    "rank": 411,
    "tip": "Speech often drops -e: žinot, matot, sakot.",
-   "order": 408
+   "order": 409
   },
   {
    "id": 415,
@@ -8198,7 +8218,7 @@
    "day": 17,
    "rank": 415,
    "tip": "Person who needs goes in to-form: Man reikėjo = I needed / I had to.",
-   "order": 409
+   "order": 410
   },
   {
    "id": 417,
@@ -8218,7 +8238,7 @@
    "day": 17,
    "rank": 417,
    "tip": "Tiesiai sakant = frankly speaking.",
-   "order": 410
+   "order": 411
   },
   {
    "id": 418,
@@ -8238,7 +8258,7 @@
    "day": 17,
    "rank": 418,
    "tip": "Gyvenimas = life; gyventi = to live (Kur gyveni? = Where do you live?).",
-   "order": 411
+   "order": 412
   },
   {
    "id": 420,
@@ -8258,7 +8278,7 @@
    "day": 17,
    "rank": 420,
    "tip": "Nė vieno = not a single one.",
-   "order": 412
+   "order": 413
   },
   {
    "id": 421,
@@ -8278,7 +8298,7 @@
    "day": 17,
    "rank": 421,
    "tip": "Feminine: vienintelė.",
-   "order": 413
+   "order": 414
   },
   {
    "id": 423,
@@ -8298,7 +8318,7 @@
    "day": 17,
    "rank": 423,
    "tip": "Ponas = Mr/sir; ponia = Mrs/madam; calling: pone!",
-   "order": 414
+   "order": 415
   },
   {
    "id": 424,
@@ -8318,7 +8338,7 @@
    "day": 17,
    "rank": 424,
    "tip": "Šalia namų = next to the house. Šalis = country/side.",
-   "order": 415
+   "order": 416
   },
   {
    "id": 425,
@@ -8338,27 +8358,147 @@
    "day": 17,
    "rank": 425,
    "tip": "Ramiai! = Calm down! / Easy!",
-   "order": 416
+   "order": 417
   },
   {
-   "id": 434,
-   "lt": "eina",
-   "en": "goes / is going / walks",
-   "exampleEn": "She goes to work by bus.",
-   "hi": "जाता है / जाती है",
-   "pa": "ਜਾਂਦਾ ਹੈ (jaanda hai)",
-   "say": "ऐइना | EI-na",
-   "anchor": "eiti ~ Sanskrit 'i / eti' (goes) — real cousins. Eina = 'jaata hai'.",
-   "root": "Sanskrit इ / एति (i / eti, to go / goes) — true cognate",
-   "phraseLt": "Jis eina namo.",
-   "phraseEn": "He's going home.",
-   "grammar": "eiti (to go) — he/she/it/they go, present",
+   "id": 426,
+   "lt": "kelias",
+   "en": "road / way / several",
+   "exampleEn": "This road goes to Vilnius.",
+   "hi": "रास्ता / सड़क / कुछ",
+   "pa": "ਰਾਹ (raah)",
+   "say": "कैलिअस | KAE-lias",
+   "anchor": "Sounds like 'kela' (banana) — a banana peel lying on the road (kelias)!",
+   "root": "",
+   "phraseLt": "Kelias į Vilnių.",
+   "phraseEn": "The road to Vilnius.",
+   "grammar": "base form (road); also object form of kelios (several)",
+   "type": "noun",
+   "priority": "Useful",
+   "day": 17,
+   "rank": 426,
+   "tip": "Geros kelionės = have a good trip. Kelias dienas = for a few days.",
+   "order": 418
+  },
+  {
+   "id": 427,
+   "lt": "aha",
+   "en": "uh-huh / yeah / I see",
+   "exampleEn": "Uh-huh, I see now.",
+   "hi": "अच्छा / हाँ",
+   "pa": "ਅੱਛਾ (achha)",
+   "say": "अहा | a-HA",
+   "anchor": "Same nod as Hindi 'achha' — easy win.",
+   "root": "",
+   "phraseLt": "Aha, supratau.",
+   "phraseEn": "Uh-huh, got it.",
+   "grammar": "base form",
+   "type": "interjection",
+   "priority": "Useful",
+   "day": 17,
+   "rank": 427,
+   "tip": "Very common casual 'yes'.",
+   "order": 419
+  },
+  {
+   "id": 428,
+   "lt": "kiekvieną",
+   "en": "every / each (object form)",
+   "exampleEn": "I drink tea every morning.",
+   "hi": "हर",
+   "pa": "ਹਰ (har)",
+   "say": "किएकविएना | kiek-VIE-na",
+   "anchor": "kiek (how many) + vienas (one) = every single one. Kiekvieną dieną = 'har din'.",
+   "root": "",
+   "phraseLt": "Kiekvieną dieną.",
+   "phraseEn": "Every day.",
+   "grammar": "kiekvienas (every) — object form",
+   "type": "adjective",
+   "priority": "Useful",
+   "day": 17,
+   "rank": 428,
+   "tip": "Time phrases use this form: kiekvieną rytą = every morning.",
+   "order": 420
+  },
+  {
+   "id": 429,
+   "lt": "visos",
+   "en": "all (feminine plural) / of all",
+   "exampleEn": "All the doors are closed.",
+   "hi": "सभी / सारी",
+   "pa": "ਸਾਰੀਆਂ (saariyaan)",
+   "say": "विसोस | VI-sos",
+   "anchor": "vis- ~ Sanskrit 'viśva' (all, whole world). Visos = all of them (feminine).",
+   "root": "Sanskrit विश्व (viśva, all) — true cognate",
+   "phraseLt": "Visos durys uždarytos.",
+   "phraseEn": "All doors are closed.",
+   "grammar": "visas (all, whole) — feminine plural or 'of' form",
+   "type": "pronoun",
+   "priority": "Useful",
+   "day": 17,
+   "rank": 429,
+   "tip": "",
+   "order": 421
+  },
+  {
+   "id": 431,
+   "lt": "atrodai",
+   "en": "you look / you seem",
+   "exampleEn": "You look tired today.",
+   "hi": "तुम लगते हो / दिखते हो",
+   "pa": "ਤੂੰ ਲੱਗਦਾ ਹੈਂ (tu lagda hain)",
+   "say": "अत्रोदै | at-RO-dai",
+   "anchor": "at-RO-dai: 'rodo' = shows. Your face SHOWS it → 'Atrodai pavargęs' = you look tired (थके हुए लग रहे हो). Same family as atrodo 'it seems'.",
+   "root": "",
+   "phraseLt": "Gražiai atrodai!",
+   "phraseEn": "You look nice!",
+   "grammar": "atrodyti (to look, seem) — 'you look', present",
    "type": "verb",
-   "priority": "Core",
-   "day": 18,
-   "rank": 434,
-   "tip": "Eina! also = OK, deal / let's go.",
-   "order": 417
+   "priority": "Useful",
+   "day": 17,
+   "rank": 431,
+   "tip": "Atrodo = it seems. Puikiai atrodai = you look great.",
+   "order": 422
+  },
+  {
+   "id": 432,
+   "lt": "vaikų",
+   "en": "of children / children's",
+   "exampleEn": "The children's room is upstairs.",
+   "hi": "बच्चों का",
+   "pa": "ਬੱਚਿਆਂ ਦਾ (bacheyaan da)",
+   "say": "वैकू | vai-KOO",
+   "anchor": "vaikas = child. 'Daug vaikų' — lots of kids in an Ambala joint family.",
+   "root": "",
+   "phraseLt": "Daug vaikų.",
+   "phraseEn": "Many children.",
+   "grammar": "vaikas (child) — 'of' plural",
+   "type": "noun",
+   "priority": "Useful",
+   "day": 17,
+   "rank": 432,
+   "tip": "After daug (many) use this form.",
+   "order": 423
+  },
+  {
+   "id": 433,
+   "lt": "pirmas",
+   "en": "first",
+   "exampleEn": "This is my first time here.",
+   "hi": "पहला",
+   "pa": "ਪਹਿਲਾ (pehla)",
+   "say": "पिर्मस | PIR-mas",
+   "anchor": "Sounds like 'prem' — first love. Related to Sanskrit 'pūrva' (earlier) and English 'first'.",
+   "root": "Sanskrit पूर्व (pūrva, earlier, former) — related through the same Indo-European root",
+   "phraseLt": "Pirmas kartas.",
+   "phraseEn": "First time.",
+   "grammar": "base form",
+   "type": "number",
+   "priority": "Useful",
+   "day": 17,
+   "rank": 433,
+   "tip": "Feminine: pirma. Pirmadienis = Monday ('first day').",
+   "order": 424
   },
   {
    "id": 436,
@@ -8378,7 +8518,7 @@
    "day": 18,
    "rank": 436,
    "tip": "Namuose / namie = at home; namo = (going) home.",
-   "order": 418
+   "order": 425
   },
   {
    "id": 441,
@@ -8398,147 +8538,47 @@
    "day": 18,
    "rank": 441,
    "tip": "Būsiu = I'll be; būsi = you'll be; bus = it'll be.",
-   "order": 419
-  },
-  {
-   "id": 426,
-   "lt": "kelias",
-   "en": "road / way / several",
-   "exampleEn": "This road goes to Vilnius.",
-   "hi": "रास्ता / सड़क / कुछ",
-   "pa": "ਰਾਹ (raah)",
-   "say": "कैलिअस | KAE-lias",
-   "anchor": "Sounds like 'kela' (banana) — a banana peel lying on the road (kelias)!",
-   "root": "",
-   "phraseLt": "Kelias į Vilnių.",
-   "phraseEn": "The road to Vilnius.",
-   "grammar": "base form (road); also object form of kelios (several)",
-   "type": "noun",
-   "priority": "Useful",
-   "day": 18,
-   "rank": 426,
-   "tip": "Geros kelionės = have a good trip. Kelias dienas = for a few days.",
-   "order": 420
-  },
-  {
-   "id": 427,
-   "lt": "aha",
-   "en": "uh-huh / yeah / I see",
-   "exampleEn": "Uh-huh, I see now.",
-   "hi": "अच्छा / हाँ",
-   "pa": "ਅੱਛਾ (achha)",
-   "say": "अहा | a-HA",
-   "anchor": "Same nod as Hindi 'achha' — easy win.",
-   "root": "",
-   "phraseLt": "Aha, supratau.",
-   "phraseEn": "Uh-huh, got it.",
-   "grammar": "base form",
-   "type": "interjection",
-   "priority": "Useful",
-   "day": 18,
-   "rank": 427,
-   "tip": "Very common casual 'yes'.",
-   "order": 421
-  },
-  {
-   "id": 428,
-   "lt": "kiekvieną",
-   "en": "every / each (object form)",
-   "exampleEn": "I drink tea every morning.",
-   "hi": "हर",
-   "pa": "ਹਰ (har)",
-   "say": "किएकविएना | kiek-VIE-na",
-   "anchor": "kiek (how many) + vienas (one) = every single one. Kiekvieną dieną = 'har din'.",
-   "root": "",
-   "phraseLt": "Kiekvieną dieną.",
-   "phraseEn": "Every day.",
-   "grammar": "kiekvienas (every) — object form",
-   "type": "adjective",
-   "priority": "Useful",
-   "day": 18,
-   "rank": 428,
-   "tip": "Time phrases use this form: kiekvieną rytą = every morning.",
-   "order": 422
-  },
-  {
-   "id": 429,
-   "lt": "visos",
-   "en": "all (feminine plural) / of all",
-   "exampleEn": "All the doors are closed.",
-   "hi": "सभी / सारी",
-   "pa": "ਸਾਰੀਆਂ (saariyaan)",
-   "say": "विसोस | VI-sos",
-   "anchor": "vis- ~ Sanskrit 'viśva' (all, whole world). Visos = all of them (feminine).",
-   "root": "Sanskrit विश्व (viśva, all) — true cognate",
-   "phraseLt": "Visos durys uždarytos.",
-   "phraseEn": "All doors are closed.",
-   "grammar": "visas (all, whole) — feminine plural or 'of' form",
-   "type": "pronoun",
-   "priority": "Useful",
-   "day": 18,
-   "rank": 429,
-   "tip": "",
-   "order": 423
-  },
-  {
-   "id": 431,
-   "lt": "atrodai",
-   "en": "you look / you seem",
-   "exampleEn": "You look tired today.",
-   "hi": "तुम लगते हो / दिखते हो",
-   "pa": "ਤੂੰ ਲੱਗਦਾ ਹੈਂ (tu lagda hain)",
-   "say": "अत्रोदै | at-RO-dai",
-   "anchor": "at-RO-dai: 'rodo' = shows. Your face SHOWS it → 'Atrodai pavargęs' = you look tired (थके हुए लग रहे हो). Same family as atrodo 'it seems'.",
-   "root": "",
-   "phraseLt": "Gražiai atrodai!",
-   "phraseEn": "You look nice!",
-   "grammar": "atrodyti (to look, seem) — 'you look', present",
-   "type": "verb",
-   "priority": "Useful",
-   "day": 18,
-   "rank": 431,
-   "tip": "Atrodo = it seems. Puikiai atrodai = you look great.",
-   "order": 424
-  },
-  {
-   "id": 432,
-   "lt": "vaikų",
-   "en": "of children / children's",
-   "exampleEn": "The children's room is upstairs.",
-   "hi": "बच्चों का",
-   "pa": "ਬੱਚਿਆਂ ਦਾ (bacheyaan da)",
-   "say": "वैकू | vai-KOO",
-   "anchor": "vaikas = child. 'Daug vaikų' — lots of kids in an Ambala joint family.",
-   "root": "",
-   "phraseLt": "Daug vaikų.",
-   "phraseEn": "Many children.",
-   "grammar": "vaikas (child) — 'of' plural",
-   "type": "noun",
-   "priority": "Useful",
-   "day": 18,
-   "rank": 432,
-   "tip": "After daug (many) use this form.",
-   "order": 425
-  },
-  {
-   "id": 433,
-   "lt": "pirmas",
-   "en": "first",
-   "exampleEn": "This is my first time here.",
-   "hi": "पहला",
-   "pa": "ਪਹਿਲਾ (pehla)",
-   "say": "पिर्मस | PIR-mas",
-   "anchor": "Sounds like 'prem' — first love. Related to Sanskrit 'pūrva' (earlier) and English 'first'.",
-   "root": "Sanskrit पूर्व (pūrva, earlier, former) — related through the same Indo-European root",
-   "phraseLt": "Pirmas kartas.",
-   "phraseEn": "First time.",
-   "grammar": "base form",
-   "type": "number",
-   "priority": "Useful",
-   "day": 18,
-   "rank": 433,
-   "tip": "Feminine: pirma. Pirmadienis = Monday ('first day').",
    "order": 426
+  },
+  {
+   "id": 452,
+   "lt": "galėtum",
+   "en": "you could / could you",
+   "exampleEn": "Could you help me, please?",
+   "hi": "क्या तुम ... सकते हो",
+   "pa": "ਕੀ ਤੂੰ ... ਸਕਦਾ ਹੈਂ (ki tu ... sakda hain)",
+   "say": "गलेतुम | ga-LAY-tum",
+   "anchor": "The polite ask: 'Ar galėtum išnešti šiukšles?' — asking the flatmate to take out the bins.",
+   "root": "",
+   "phraseLt": "Ar galėtum padėti?",
+   "phraseEn": "Could you help?",
+   "grammar": "galėti (can) — 'would' form: you could",
+   "type": "verb",
+   "priority": "Core",
+   "day": 18,
+   "rank": 452,
+   "tip": "With strangers: Ar galėtumėte...?",
+   "order": 427
+  },
+  {
+   "id": 458,
+   "lt": "esame",
+   "en": "we are",
+   "exampleEn": "We are friends.",
+   "hi": "हम हैं",
+   "pa": "ਅਸੀਂ ਹਾਂ (asin haan)",
+   "say": "ऐसमै | AE-sa-me",
+   "anchor": "Like esi ~ Sanskrit 'asi', esame comes from the same 'as' (to be) root — 'hum hain'.",
+   "root": "Sanskrit अस् (as, to be) — true cognate",
+   "phraseLt": "Mes esame draugai.",
+   "phraseEn": "We are friends.",
+   "grammar": "būti (to be) — 'we are'",
+   "type": "verb",
+   "priority": "Core",
+   "day": 18,
+   "rank": 458,
+   "tip": "Speech often shortens to esam, or drops it: Mes draugai.",
+   "order": 428
   },
   {
    "id": 435,
@@ -8558,7 +8598,7 @@
    "day": 18,
    "rank": 435,
    "tip": "",
-   "order": 427
+   "order": 429
   },
   {
    "id": 437,
@@ -8578,7 +8618,7 @@
    "day": 18,
    "rank": 437,
    "tip": "-tų is the 'would' ending for he/she/they.",
-   "order": 428
+   "order": 430
   },
   {
    "id": 438,
@@ -8598,7 +8638,7 @@
    "day": 18,
    "rank": 438,
    "tip": "",
-   "order": 429
+   "order": 431
   },
   {
    "id": 439,
@@ -8618,7 +8658,7 @@
    "day": 18,
    "rank": 439,
    "tip": "Kitaip sakant = in other words.",
-   "order": 430
+   "order": 432
   },
   {
    "id": 440,
@@ -8638,7 +8678,7 @@
    "day": 18,
    "rank": 440,
    "tip": "Dalykas = matter/thing (abstract); daiktas = physical object.",
-   "order": 431
+   "order": 433
   },
   {
    "id": 442,
@@ -8658,7 +8698,7 @@
    "day": 18,
    "rank": 442,
    "tip": "Turėčiau = I should; turėtum = you should.",
-   "order": 432
+   "order": 434
   },
   {
    "id": 444,
@@ -8678,7 +8718,7 @@
    "day": 18,
    "rank": 444,
    "tip": "Matai? = you see? (now); matei = you saw.",
-   "order": 433
+   "order": 435
   },
   {
    "id": 446,
@@ -8698,7 +8738,7 @@
    "day": 18,
    "rank": 446,
    "tip": "Žemė = Earth / land / soil.",
-   "order": 434
+   "order": 436
   },
   {
    "id": 447,
@@ -8718,7 +8758,7 @@
    "day": 18,
    "rank": 447,
    "tip": "",
-   "order": 435
+   "order": 437
   },
   {
    "id": 448,
@@ -8738,7 +8778,7 @@
    "day": 18,
    "rank": 448,
    "tip": "Pagal tvarkaraštį = according to the timetable.",
-   "order": 436
+   "order": 438
   },
   {
    "id": 449,
@@ -8758,7 +8798,7 @@
    "day": 18,
    "rank": 449,
    "tip": "Formal phone answer: Klausau. (Hello, I'm listening.)",
-   "order": 437
+   "order": 439
   },
   {
    "id": 450,
@@ -8778,7 +8818,147 @@
    "day": 18,
    "rank": 450,
    "tip": "Dievo dėka = thank God.",
-   "order": 438
+   "order": 440
+  },
+  {
+   "id": 451,
+   "lt": "akis",
+   "en": "eye / eyes (object)",
+   "exampleEn": "She has blue eyes.",
+   "hi": "आँख",
+   "pa": "ਅੱਖ (akkh)",
+   "say": "अकिस | a-KIS",
+   "anchor": "akis ~ Sanskrit 'akṣi', Punjabi 'akkh' — real cousins, almost the same word!",
+   "root": "Sanskrit अक्षि (akṣi, eye) — true cognate",
+   "phraseLt": "Užmerk akis.",
+   "phraseEn": "Close your eyes.",
+   "grammar": "base form (eye); also plural object 'eyes'",
+   "type": "noun",
+   "priority": "Useful",
+   "day": 18,
+   "rank": 451,
+   "tip": "Plural: akys. Akiniai = glasses.",
+   "order": 441
+  },
+  {
+   "id": 453,
+   "lt": "vaikinai",
+   "en": "guys / boys",
+   "exampleEn": "Hey guys, let's go!",
+   "hi": "लड़को / यारो",
+   "pa": "ਮੁੰਡਿਓ (mundeyo)",
+   "say": "वैकिनै | vai-KI-nai",
+   "anchor": "vaikas = child → vaikinas = young guy. 'Vaikinai!' = 'Oye mundeyo!'",
+   "root": "",
+   "phraseLt": "Vaikinai, einam!",
+   "phraseEn": "Guys, let's go!",
+   "grammar": "vaikinas (guy, boyfriend) — plural",
+   "type": "noun",
+   "priority": "Useful",
+   "day": 18,
+   "rank": 453,
+   "tip": "Girls: merginos.",
+   "order": 442
+  },
+  {
+   "id": 454,
+   "lt": "šeima",
+   "en": "family",
+   "exampleEn": "My family lives in India.",
+   "hi": "परिवार",
+   "pa": "ਪਰਿਵਾਰ (parivaar)",
+   "say": "शैइमा | shei-MA",
+   "anchor": "Sounds like 'shaam' — evening, when the whole family sits together for chai.",
+   "root": "",
+   "phraseLt": "Mano šeima Indijoje.",
+   "phraseEn": "My family is in India.",
+   "grammar": "base form",
+   "type": "noun",
+   "priority": "Useful",
+   "day": 18,
+   "rank": 454,
+   "tip": "Šeimos nariai = family members.",
+   "order": 443
+  },
+  {
+   "id": 455,
+   "lt": "pasaulio",
+   "en": "of the world",
+   "exampleEn": "He is the best in the world.",
+   "hi": "दुनिया का",
+   "pa": "ਦੁਨੀਆ ਦਾ (duniya da)",
+   "say": "पसाउलियो | pa-SAU-lio",
+   "anchor": "pa- (under) + saulė (sun) = everything under the sun. Saulė ~ Sanskrit 'sūrya'.",
+   "root": "Sanskrit सूर्य (sūrya, sun), via saulė (sun) — true cognate",
+   "phraseLt": "Pasaulio čempionas.",
+   "phraseEn": "World champion.",
+   "grammar": "pasaulis (world) — 'of' form",
+   "type": "noun",
+   "priority": "Useful",
+   "day": 18,
+   "rank": 455,
+   "tip": "Cricket? Pasaulio taurė = World Cup.",
+   "order": 444
+  },
+  {
+   "id": 456,
+   "lt": "visko",
+   "en": "of everything / everything",
+   "exampleEn": "Thanks for everything.",
+   "hi": "सब कुछ (का)",
+   "pa": "ਸਭ ਕੁਝ (sabh kujh)",
+   "say": "विस्को | VIS-ko",
+   "anchor": "vis- ~ Sanskrit 'viśva' (all). 'Visko gero!' = 'all the best!' — a friendly goodbye.",
+   "root": "Sanskrit विश्व (viśva, all) — true cognate",
+   "phraseLt": "Visko gero!",
+   "phraseEn": "All the best!",
+   "grammar": "viskas (everything) — 'of' form",
+   "type": "pronoun",
+   "priority": "Useful",
+   "day": 18,
+   "rank": 456,
+   "tip": "Visko gero! = All the best! (friendly goodbye).",
+   "order": 445
+  },
+  {
+   "id": 457,
+   "lt": "niekam",
+   "en": "to nobody / for nobody",
+   "exampleEn": "Don't tell anybody.",
+   "hi": "किसी को नहीं",
+   "pa": "ਕਿਸੇ ਨੂੰ ਨਹੀਂ (kise nu nahin)",
+   "say": "निएकम | nie-KAM",
+   "anchor": "ne (no) + kas (who, ~ Sanskrit 'kaḥ') = nobody. Niekam = 'kisi ko nahin' — a secret!",
+   "root": "Same pronoun family as Sanskrit कः (kaḥ, who) — true cognate",
+   "phraseLt": "Niekam nesakyk.",
+   "phraseEn": "Don't tell anyone.",
+   "grammar": "niekas (nobody) — to/for form",
+   "type": "pronoun",
+   "priority": "Useful",
+   "day": 18,
+   "rank": 457,
+   "tip": "Double negatives are normal: Niekam nesakyk.",
+   "order": 446
+  },
+  {
+   "id": 459,
+   "lt": "tris",
+   "en": "three (object form)",
+   "exampleEn": "I called you three times.",
+   "hi": "तीन",
+   "pa": "ਤਿੰਨ (tinn)",
+   "say": "त्रिस | TRIS",
+   "anchor": "trys ~ Sanskrit 'tri' — real cousins. Tris kartus = 'teen baar'.",
+   "root": "Sanskrit त्रि (tri, three) — true cognate",
+   "phraseLt": "Tris kartus.",
+   "phraseEn": "Three times.",
+   "grammar": "trys (three) — object form",
+   "type": "number",
+   "priority": "Useful",
+   "day": 18,
+   "rank": 459,
+   "tip": "Trys = subject form; tris = object form.",
+   "order": 447
   },
   {
    "id": 443,
@@ -8798,7 +8978,7 @@
    "day": 18,
    "rank": 443,
    "tip": "Old-fashioned; in real life just say Atsiprašau.",
-   "order": 439
+   "order": 448
   },
   {
    "id": 445,
@@ -8818,47 +8998,7 @@
    "day": 18,
    "rank": 445,
    "tip": "",
-   "order": 440
-  },
-  {
-   "id": 452,
-   "lt": "galėtum",
-   "en": "you could / could you",
-   "exampleEn": "Could you help me, please?",
-   "hi": "क्या तुम ... सकते हो",
-   "pa": "ਕੀ ਤੂੰ ... ਸਕਦਾ ਹੈਂ (ki tu ... sakda hain)",
-   "say": "गलेतुम | ga-LAY-tum",
-   "anchor": "The polite ask: 'Ar galėtum išnešti šiukšles?' — asking the flatmate to take out the bins.",
-   "root": "",
-   "phraseLt": "Ar galėtum padėti?",
-   "phraseEn": "Could you help?",
-   "grammar": "galėti (can) — 'would' form: you could",
-   "type": "verb",
-   "priority": "Core",
-   "day": 19,
-   "rank": 452,
-   "tip": "With strangers: Ar galėtumėte...?",
-   "order": 441
-  },
-  {
-   "id": 458,
-   "lt": "esame",
-   "en": "we are",
-   "exampleEn": "We are friends.",
-   "hi": "हम हैं",
-   "pa": "ਅਸੀਂ ਹਾਂ (asin haan)",
-   "say": "ऐसमै | AE-sa-me",
-   "anchor": "Like esi ~ Sanskrit 'asi', esame comes from the same 'as' (to be) root — 'hum hain'.",
-   "root": "Sanskrit अस् (as, to be) — true cognate",
-   "phraseLt": "Mes esame draugai.",
-   "phraseEn": "We are friends.",
-   "grammar": "būti (to be) — 'we are'",
-   "type": "verb",
-   "priority": "Core",
-   "day": 19,
-   "rank": 458,
-   "tip": "Speech often shortens to esam, or drops it: Mes draugai.",
-   "order": 442
+   "order": 449
   },
   {
    "id": 464,
@@ -8878,7 +9018,7 @@
    "day": 19,
    "rank": 464,
    "tip": "Supratau = got it; Nesupratau = I didn't understand — key learner phrase.",
-   "order": 443
+   "order": 450
   },
   {
    "id": 472,
@@ -8898,7 +9038,7 @@
    "day": 19,
    "rank": 472,
    "tip": "Ar kalbate angliškai? = Do you speak English?",
-   "order": 444
+   "order": 451
   },
   {
    "id": 475,
@@ -8918,147 +9058,47 @@
    "day": 19,
    "rank": 475,
    "tip": "Only on the phone; in person say Labas.",
-   "order": 445
-  },
-  {
-   "id": 451,
-   "lt": "akis",
-   "en": "eye / eyes (object)",
-   "exampleEn": "She has blue eyes.",
-   "hi": "आँख",
-   "pa": "ਅੱਖ (akkh)",
-   "say": "अकिस | a-KIS",
-   "anchor": "akis ~ Sanskrit 'akṣi', Punjabi 'akkh' — real cousins, almost the same word!",
-   "root": "Sanskrit अक्षि (akṣi, eye) — true cognate",
-   "phraseLt": "Užmerk akis.",
-   "phraseEn": "Close your eyes.",
-   "grammar": "base form (eye); also plural object 'eyes'",
-   "type": "noun",
-   "priority": "Useful",
-   "day": 19,
-   "rank": 451,
-   "tip": "Plural: akys. Akiniai = glasses.",
-   "order": 446
-  },
-  {
-   "id": 453,
-   "lt": "vaikinai",
-   "en": "guys / boys",
-   "exampleEn": "Hey guys, let's go!",
-   "hi": "लड़को / यारो",
-   "pa": "ਮੁੰਡਿਓ (mundeyo)",
-   "say": "वैकिनै | vai-KI-nai",
-   "anchor": "vaikas = child → vaikinas = young guy. 'Vaikinai!' = 'Oye mundeyo!'",
-   "root": "",
-   "phraseLt": "Vaikinai, einam!",
-   "phraseEn": "Guys, let's go!",
-   "grammar": "vaikinas (guy, boyfriend) — plural",
-   "type": "noun",
-   "priority": "Useful",
-   "day": 19,
-   "rank": 453,
-   "tip": "Girls: merginos.",
-   "order": 447
-  },
-  {
-   "id": 454,
-   "lt": "šeima",
-   "en": "family",
-   "exampleEn": "My family lives in India.",
-   "hi": "परिवार",
-   "pa": "ਪਰਿਵਾਰ (parivaar)",
-   "say": "शैइमा | shei-MA",
-   "anchor": "Sounds like 'shaam' — evening, when the whole family sits together for chai.",
-   "root": "",
-   "phraseLt": "Mano šeima Indijoje.",
-   "phraseEn": "My family is in India.",
-   "grammar": "base form",
-   "type": "noun",
-   "priority": "Useful",
-   "day": 19,
-   "rank": 454,
-   "tip": "Šeimos nariai = family members.",
-   "order": 448
-  },
-  {
-   "id": 455,
-   "lt": "pasaulio",
-   "en": "of the world",
-   "exampleEn": "He is the best in the world.",
-   "hi": "दुनिया का",
-   "pa": "ਦੁਨੀਆ ਦਾ (duniya da)",
-   "say": "पसाउलियो | pa-SAU-lio",
-   "anchor": "pa- (under) + saulė (sun) = everything under the sun. Saulė ~ Sanskrit 'sūrya'.",
-   "root": "Sanskrit सूर्य (sūrya, sun), via saulė (sun) — true cognate",
-   "phraseLt": "Pasaulio čempionas.",
-   "phraseEn": "World champion.",
-   "grammar": "pasaulis (world) — 'of' form",
-   "type": "noun",
-   "priority": "Useful",
-   "day": 19,
-   "rank": 455,
-   "tip": "Cricket? Pasaulio taurė = World Cup.",
-   "order": 449
-  },
-  {
-   "id": 456,
-   "lt": "visko",
-   "en": "of everything / everything",
-   "exampleEn": "Thanks for everything.",
-   "hi": "सब कुछ (का)",
-   "pa": "ਸਭ ਕੁਝ (sabh kujh)",
-   "say": "विस्को | VIS-ko",
-   "anchor": "vis- ~ Sanskrit 'viśva' (all). 'Visko gero!' = 'all the best!' — a friendly goodbye.",
-   "root": "Sanskrit विश्व (viśva, all) — true cognate",
-   "phraseLt": "Visko gero!",
-   "phraseEn": "All the best!",
-   "grammar": "viskas (everything) — 'of' form",
-   "type": "pronoun",
-   "priority": "Useful",
-   "day": 19,
-   "rank": 456,
-   "tip": "Visko gero! = All the best! (friendly goodbye).",
-   "order": 450
-  },
-  {
-   "id": 457,
-   "lt": "niekam",
-   "en": "to nobody / for nobody",
-   "exampleEn": "Don't tell anybody.",
-   "hi": "किसी को नहीं",
-   "pa": "ਕਿਸੇ ਨੂੰ ਨਹੀਂ (kise nu nahin)",
-   "say": "निएकम | nie-KAM",
-   "anchor": "ne (no) + kas (who, ~ Sanskrit 'kaḥ') = nobody. Niekam = 'kisi ko nahin' — a secret!",
-   "root": "Same pronoun family as Sanskrit कः (kaḥ, who) — true cognate",
-   "phraseLt": "Niekam nesakyk.",
-   "phraseEn": "Don't tell anyone.",
-   "grammar": "niekas (nobody) — to/for form",
-   "type": "pronoun",
-   "priority": "Useful",
-   "day": 19,
-   "rank": 457,
-   "tip": "Double negatives are normal: Niekam nesakyk.",
-   "order": 451
-  },
-  {
-   "id": 459,
-   "lt": "tris",
-   "en": "three (object form)",
-   "exampleEn": "I called you three times.",
-   "hi": "तीन",
-   "pa": "ਤਿੰਨ (tinn)",
-   "say": "त्रिस | TRIS",
-   "anchor": "trys ~ Sanskrit 'tri' — real cousins. Tris kartus = 'teen baar'.",
-   "root": "Sanskrit त्रि (tri, three) — true cognate",
-   "phraseLt": "Tris kartus.",
-   "phraseEn": "Three times.",
-   "grammar": "trys (three) — object form",
-   "type": "number",
-   "priority": "Useful",
-   "day": 19,
-   "rank": 459,
-   "tip": "Trys = subject form; tris = object form.",
    "order": 452
+  },
+  {
+   "id": 477,
+   "lt": "esate",
+   "en": "you are (polite / plural)",
+   "exampleEn": "Where are you from?",
+   "hi": "आप हैं",
+   "pa": "ਤੁਸੀਂ ਹੋ (tusi ho)",
+   "say": "ऐसतै | AE-sa-te",
+   "anchor": "Same 'as' (to be) root as Sanskrit 'asi / asti'. Esate = 'aap hain'.",
+   "root": "Sanskrit अस् (as, to be) — true cognate",
+   "phraseLt": "Iš kur jūs esate?",
+   "phraseEn": "Where are you from?",
+   "grammar": "būti (to be) — polite or plural 'you are'",
+   "type": "verb",
+   "priority": "Core",
+   "day": 19,
+   "rank": 477,
+   "tip": "Iš kur esate? — common question; answer: Iš Indijos.",
+   "order": 453
+  },
+  {
+   "id": 481,
+   "lt": "nepatinka",
+   "en": "don't like / doesn't please",
+   "exampleEn": "I don't like cold weather.",
+   "hi": "पसंद नहीं",
+   "pa": "ਪਸੰਦ ਨਹੀਂ (pasand nahin)",
+   "say": "नैपतिंका | ne-pa-TIN-ka",
+   "anchor": "Built just like Hindi: 'mujhe pasand nahin' = 'man nepatinka' (to me, not pleasing).",
+   "root": "ne- ~ Sanskrit न (na, not) — true cognate",
+   "phraseLt": "Man nepatinka šaltis.",
+   "phraseEn": "I don't like the cold.",
+   "grammar": "patikti (to like, please) with ne- — present",
+   "type": "verb",
+   "priority": "Core",
+   "day": 19,
+   "rank": 481,
+   "tip": "Liker goes in to-form: Man patinka = I like.",
+   "order": 454
   },
   {
    "id": 460,
@@ -9078,7 +9118,7 @@
    "day": 19,
    "rank": 460,
    "tip": "Girdžiu = I hear. Ar girdi? = Do you hear me?",
-   "order": 453
+   "order": 455
   },
   {
    "id": 461,
@@ -9098,7 +9138,7 @@
    "day": 19,
    "rank": 461,
    "tip": "Man reikės... = I'll need...",
-   "order": 454
+   "order": 456
   },
   {
    "id": 465,
@@ -9118,7 +9158,7 @@
    "day": 19,
    "rank": 465,
    "tip": "Vandens, prašau = Water, please. Gazuoto / negazuoto = sparkling / still.",
-   "order": 455
+   "order": 457
   },
   {
    "id": 466,
@@ -9138,7 +9178,7 @@
    "day": 19,
    "rank": 466,
    "tip": "Šiuo metu = currently (formal, common in notices).",
-   "order": 456
+   "order": 458
   },
   {
    "id": 467,
@@ -9158,7 +9198,7 @@
    "day": 19,
    "rank": 467,
    "tip": "Tad is a bit bookish; in speech tai is more common.",
-   "order": 457
+   "order": 459
   },
   {
    "id": 469,
@@ -9178,7 +9218,7 @@
    "day": 19,
    "rank": 469,
    "tip": "",
-   "order": 458
+   "order": 460
   },
   {
    "id": 470,
@@ -9198,7 +9238,7 @@
    "day": 19,
    "rank": 470,
    "tip": "",
-   "order": 459
+   "order": 461
   },
   {
    "id": 471,
@@ -9218,7 +9258,7 @@
    "day": 19,
    "rank": 471,
    "tip": "Namų darbai = homework or house chores.",
-   "order": 460
+   "order": 462
   },
   {
    "id": 473,
@@ -9238,7 +9278,7 @@
    "day": 19,
    "rank": 473,
    "tip": "Seniai nesimatėm! = Long time no see!",
-   "order": 461
+   "order": 463
   },
   {
    "id": 474,
@@ -9258,7 +9298,147 @@
    "day": 19,
    "rank": 474,
    "tip": "Oho = surprise/admiration; ojoj = uh-oh.",
-   "order": 462
+   "order": 464
+  },
+  {
+   "id": 476,
+   "lt": "geriausias",
+   "en": "the best",
+   "exampleEn": "You are the best friend.",
+   "hi": "सबसे अच्छा",
+   "pa": "ਸਭ ਤੋਂ ਵਧੀਆ (sabh ton vadhiya)",
+   "say": "गैर्याउस्यस | ge-RYAU-sias",
+   "anchor": "geras (good) → geresnis (better) → geriausias (best) = 'sabse badhiya'.",
+   "root": "",
+   "phraseLt": "Tu geriausias!",
+   "phraseEn": "You're the best!",
+   "grammar": "geras (good) — 'best' form",
+   "type": "adjective",
+   "priority": "Useful",
+   "day": 19,
+   "rank": 476,
+   "tip": "Feminine: geriausia. Geriausi linkėjimai = best wishes.",
+   "order": 465
+  },
+  {
+   "id": 478,
+   "lt": "pagaliau",
+   "en": "finally / at last",
+   "exampleEn": "Finally, the bus is here!",
+   "hi": "आख़िरकार",
+   "pa": "ਆਖ਼ਿਰਕਾਰ (aakhirkaar)",
+   "say": "पगल्याउ | pa-ga-LYAU",
+   "anchor": "Sounds like 'paagal-yau' — waited so long for the trolleybus you went paagal. 'Pagaliau!'",
+   "root": "",
+   "phraseLt": "Pagaliau namie!",
+   "phraseEn": "Finally home!",
+   "grammar": "base form",
+   "type": "adverb",
+   "priority": "Useful",
+   "day": 19,
+   "rank": 478,
+   "tip": "",
+   "order": 466
+  },
+  {
+   "id": 479,
+   "lt": "mirties",
+   "en": "of death",
+   "exampleEn": "He is not afraid of death.",
+   "hi": "मौत का / मृत्यु का",
+   "pa": "ਮੌਤ ਦਾ (maut da)",
+   "say": "मिर्तिएस | mir-TIES",
+   "anchor": "mirtis ~ Sanskrit 'mṛtyu' — real cousins. Mirties = 'mrityu ka'.",
+   "root": "Sanskrit मृत्यु (mṛtyu, death) — true cognate",
+   "phraseLt": "Mirties bausmė.",
+   "phraseEn": "Death penalty.",
+   "grammar": "mirtis (death) — 'of' form",
+   "type": "noun",
+   "priority": "Useful",
+   "day": 19,
+   "rank": 479,
+   "tip": "",
+   "order": 467
+  },
+  {
+   "id": 480,
+   "lt": "pavyko",
+   "en": "it worked / managed / succeeded",
+   "exampleEn": "It worked! We did it!",
+   "hi": "हो गया / कामयाब रहे",
+   "pa": "ਹੋ ਗਿਆ (ho gaya)",
+   "say": "पवीको | pa-VEE-ko",
+   "anchor": "Shout it when the VPN finally connects for a customer: 'Pavyko!' = 'ho gaya!'",
+   "root": "",
+   "phraseLt": "Mums pavyko!",
+   "phraseEn": "We did it!",
+   "grammar": "pavykti (to succeed, work out) — past",
+   "type": "verb",
+   "priority": "Useful",
+   "day": 19,
+   "rank": 480,
+   "tip": "Who succeeds goes in to-form: Man pavyko = I managed.",
+   "order": 468
+  },
+  {
+   "id": 482,
+   "lt": "metas",
+   "en": "time (the right moment)",
+   "exampleEn": "It is time to go.",
+   "hi": "समय / वक़्त",
+   "pa": "ਵੇਲਾ (vela)",
+   "say": "मैतस | MAE-tas",
+   "anchor": "'Metas eiti' — like Mummy-ji tapping her watch: 'chalo, time ho gaya.' Šiuo metu = at the moment.",
+   "root": "",
+   "phraseLt": "Metas eiti.",
+   "phraseEn": "Time to go.",
+   "grammar": "base form",
+   "type": "noun",
+   "priority": "Useful",
+   "day": 19,
+   "rank": 482,
+   "tip": "Metai = year(s); laikas = time (general).",
+   "order": 469
+  },
+  {
+   "id": 483,
+   "lt": "mumis",
+   "en": "(with) us",
+   "exampleEn": "Come with us tonight.",
+   "hi": "हमारे साथ",
+   "pa": "ਸਾਡੇ ਨਾਲ (saade naal)",
+   "say": "मुमिस | mu-MIS",
+   "anchor": "mes = we → su mumis = with us. Hear 'hum' inside: 'su MUMis' = 'hum ke saath'.",
+   "root": "",
+   "phraseLt": "Eik su mumis.",
+   "phraseEn": "Come with us.",
+   "grammar": "mes (we) — 'with/by' form",
+   "type": "pronoun",
+   "priority": "Useful",
+   "day": 19,
+   "rank": 483,
+   "tip": "Su mumis = with us; mums = to/for us.",
+   "order": 470
+  },
+  {
+   "id": 484,
+   "lt": "savaitę",
+   "en": "week (object form / for a week)",
+   "exampleEn": "See you next week.",
+   "hi": "हफ़्ता / हफ़्ते",
+   "pa": "ਹਫ਼ਤਾ (hafta)",
+   "say": "सवैतै | sa-VAI-te",
+   "anchor": "Sounds like 'saat vaar' (seven days) — that's a week! (sound-alike only)",
+   "root": "",
+   "phraseLt": "Kitą savaitę.",
+   "phraseEn": "Next week.",
+   "grammar": "savaitė (week) — object form",
+   "type": "noun",
+   "priority": "Useful",
+   "day": 19,
+   "rank": 484,
+   "tip": "Time phrases use this form: kitą savaitę, per savaitę.",
+   "order": 471
   },
   {
    "id": 462,
@@ -9278,7 +9458,7 @@
    "day": 19,
    "rank": 462,
    "tip": "",
-   "order": 463
+   "order": 472
   },
   {
    "id": 463,
@@ -9298,7 +9478,7 @@
    "day": 19,
    "rank": 463,
    "tip": "Formal word for doctor: gydytojas.",
-   "order": 464
+   "order": 473
   },
   {
    "id": 468,
@@ -9318,47 +9498,7 @@
    "day": 19,
    "rank": 468,
    "tip": "Mostly Catholic country; some find it disrespectful.",
-   "order": 465
-  },
-  {
-   "id": 477,
-   "lt": "esate",
-   "en": "you are (polite / plural)",
-   "exampleEn": "Where are you from?",
-   "hi": "आप हैं",
-   "pa": "ਤੁਸੀਂ ਹੋ (tusi ho)",
-   "say": "ऐसतै | AE-sa-te",
-   "anchor": "Same 'as' (to be) root as Sanskrit 'asi / asti'. Esate = 'aap hain'.",
-   "root": "Sanskrit अस् (as, to be) — true cognate",
-   "phraseLt": "Iš kur jūs esate?",
-   "phraseEn": "Where are you from?",
-   "grammar": "būti (to be) — polite or plural 'you are'",
-   "type": "verb",
-   "priority": "Core",
-   "day": 20,
-   "rank": 477,
-   "tip": "Iš kur esate? — common question; answer: Iš Indijos.",
-   "order": 466
-  },
-  {
-   "id": 481,
-   "lt": "nepatinka",
-   "en": "don't like / doesn't please",
-   "exampleEn": "I don't like cold weather.",
-   "hi": "पसंद नहीं",
-   "pa": "ਪਸੰਦ ਨਹੀਂ (pasand nahin)",
-   "say": "नैपतिंका | ne-pa-TIN-ka",
-   "anchor": "Built just like Hindi: 'mujhe pasand nahin' = 'man nepatinka' (to me, not pleasing).",
-   "root": "ne- ~ Sanskrit न (na, not) — true cognate",
-   "phraseLt": "Man nepatinka šaltis.",
-   "phraseEn": "I don't like the cold.",
-   "grammar": "patikti (to like, please) with ne- — present",
-   "type": "verb",
-   "priority": "Core",
-   "day": 20,
-   "rank": 481,
-   "tip": "Liker goes in to-form: Man patinka = I like.",
-   "order": 467
+   "order": 474
   },
   {
    "id": 489,
@@ -9378,147 +9518,67 @@
    "day": 20,
    "rank": 489,
    "tip": "Šitas, prašau = This one, please (pointing in a shop).",
-   "order": 468
-  },
-  {
-   "id": 476,
-   "lt": "geriausias",
-   "en": "the best",
-   "exampleEn": "You are the best friend.",
-   "hi": "सबसे अच्छा",
-   "pa": "ਸਭ ਤੋਂ ਵਧੀਆ (sabh ton vadhiya)",
-   "say": "गैर्याउस्यस | ge-RYAU-sias",
-   "anchor": "geras (good) → geresnis (better) → geriausias (best) = 'sabse badhiya'.",
-   "root": "",
-   "phraseLt": "Tu geriausias!",
-   "phraseEn": "You're the best!",
-   "grammar": "geras (good) — 'best' form",
-   "type": "adjective",
-   "priority": "Useful",
-   "day": 20,
-   "rank": 476,
-   "tip": "Feminine: geriausia. Geriausi linkėjimai = best wishes.",
-   "order": 469
-  },
-  {
-   "id": 478,
-   "lt": "pagaliau",
-   "en": "finally / at last",
-   "exampleEn": "Finally, the bus is here!",
-   "hi": "आख़िरकार",
-   "pa": "ਆਖ਼ਿਰਕਾਰ (aakhirkaar)",
-   "say": "पगल्याउ | pa-ga-LYAU",
-   "anchor": "Sounds like 'paagal-yau' — waited so long for the trolleybus you went paagal. 'Pagaliau!'",
-   "root": "",
-   "phraseLt": "Pagaliau namie!",
-   "phraseEn": "Finally home!",
-   "grammar": "base form",
-   "type": "adverb",
-   "priority": "Useful",
-   "day": 20,
-   "rank": 478,
-   "tip": "",
-   "order": 470
-  },
-  {
-   "id": 479,
-   "lt": "mirties",
-   "en": "of death",
-   "exampleEn": "He is not afraid of death.",
-   "hi": "मौत का / मृत्यु का",
-   "pa": "ਮੌਤ ਦਾ (maut da)",
-   "say": "मिर्तिएस | mir-TIES",
-   "anchor": "mirtis ~ Sanskrit 'mṛtyu' — real cousins. Mirties = 'mrityu ka'.",
-   "root": "Sanskrit मृत्यु (mṛtyu, death) — true cognate",
-   "phraseLt": "Mirties bausmė.",
-   "phraseEn": "Death penalty.",
-   "grammar": "mirtis (death) — 'of' form",
-   "type": "noun",
-   "priority": "Useful",
-   "day": 20,
-   "rank": 479,
-   "tip": "",
-   "order": 471
-  },
-  {
-   "id": 480,
-   "lt": "pavyko",
-   "en": "it worked / managed / succeeded",
-   "exampleEn": "It worked! We did it!",
-   "hi": "हो गया / कामयाब रहे",
-   "pa": "ਹੋ ਗਿਆ (ho gaya)",
-   "say": "पवीको | pa-VEE-ko",
-   "anchor": "Shout it when the VPN finally connects for a customer: 'Pavyko!' = 'ho gaya!'",
-   "root": "",
-   "phraseLt": "Mums pavyko!",
-   "phraseEn": "We did it!",
-   "grammar": "pavykti (to succeed, work out) — past",
-   "type": "verb",
-   "priority": "Useful",
-   "day": 20,
-   "rank": 480,
-   "tip": "Who succeeds goes in to-form: Man pavyko = I managed.",
-   "order": 472
-  },
-  {
-   "id": 482,
-   "lt": "metas",
-   "en": "time (the right moment)",
-   "exampleEn": "It is time to go.",
-   "hi": "समय / वक़्त",
-   "pa": "ਵੇਲਾ (vela)",
-   "say": "मैतस | MAE-tas",
-   "anchor": "'Metas eiti' — like Mummy-ji tapping her watch: 'chalo, time ho gaya.' Šiuo metu = at the moment.",
-   "root": "",
-   "phraseLt": "Metas eiti.",
-   "phraseEn": "Time to go.",
-   "grammar": "base form",
-   "type": "noun",
-   "priority": "Useful",
-   "day": 20,
-   "rank": 482,
-   "tip": "Metai = year(s); laikas = time (general).",
-   "order": 473
-  },
-  {
-   "id": 483,
-   "lt": "mumis",
-   "en": "(with) us",
-   "exampleEn": "Come with us tonight.",
-   "hi": "हमारे साथ",
-   "pa": "ਸਾਡੇ ਨਾਲ (saade naal)",
-   "say": "मुमिस | mu-MIS",
-   "anchor": "mes = we → su mumis = with us. Hear 'hum' inside: 'su MUMis' = 'hum ke saath'.",
-   "root": "",
-   "phraseLt": "Eik su mumis.",
-   "phraseEn": "Come with us.",
-   "grammar": "mes (we) — 'with/by' form",
-   "type": "pronoun",
-   "priority": "Useful",
-   "day": 20,
-   "rank": 483,
-   "tip": "Su mumis = with us; mums = to/for us.",
-   "order": 474
-  },
-  {
-   "id": 484,
-   "lt": "savaitę",
-   "en": "week (object form / for a week)",
-   "exampleEn": "See you next week.",
-   "hi": "हफ़्ता / हफ़्ते",
-   "pa": "ਹਫ਼ਤਾ (hafta)",
-   "say": "सवैतै | sa-VAI-te",
-   "anchor": "Sounds like 'saat vaar' (seven days) — that's a week! (sound-alike only)",
-   "root": "",
-   "phraseLt": "Kitą savaitę.",
-   "phraseEn": "Next week.",
-   "grammar": "savaitė (week) — object form",
-   "type": "noun",
-   "priority": "Useful",
-   "day": 20,
-   "rank": 484,
-   "tip": "Time phrases use this form: kitą savaitę, per savaitę.",
    "order": 475
+  },
+  {
+   "id": 501,
+   "lt": "galėjo",
+   "en": "could / was able to (he, she, it, they)",
+   "exampleEn": "He could not come yesterday.",
+   "hi": "सकता था / सकती थी",
+   "pa": "ਸਕਦਾ ਸੀ (sakda si)",
+   "say": "गलेयो | ga-LAY-yo",
+   "anchor": "You know galiu (I can). galėjo = could — 'ga-LAY-yo… ho sakta tha!' Same family as gal (maybe).",
+   "root": "",
+   "phraseLt": "Jis galėjo padėti.",
+   "phraseEn": "He was able to help.",
+   "grammar": "galėti (to be able) — past: he/she/it/they could",
+   "type": "verb",
+   "priority": "Core",
+   "day": 20,
+   "rank": 501,
+   "tip": "Galėjo būti blogiau = it could have been worse.",
+   "order": 476
+  },
+  {
+   "id": 503,
+   "lt": "myli",
+   "en": "loves / you love (he, she, they love; tu form too)",
+   "exampleEn": "My mother loves me very much.",
+   "hi": "प्यार करता / करती है",
+   "pa": "ਪਿਆਰ ਕਰਦਾ / ਕਰਦੀ ਹੈ (pyaar karda / kardi hai)",
+   "say": "मीलि | MEE-li",
+   "anchor": "Mom on a video call from Ambala, MEE-les (miles) away: 'Mama tave myli.' myliu = I love, myli = she loves.",
+   "root": "Related to Russian милый (milyj, dear) — Balto-Slavic cognate",
+   "phraseLt": "Mama tave myli.",
+   "phraseEn": "Mom loves you.",
+   "grammar": "mylėti (to love) — present: he/she/they love, you (tu) love",
+   "type": "verb",
+   "priority": "Core",
+   "day": 20,
+   "rank": 503,
+   "tip": "Myliu tave = I love you; Jis ją myli = he loves her.",
+   "order": 477
+  },
+  {
+   "id": 505,
+   "lt": "galim",
+   "en": "we can (spoken)",
+   "exampleEn": "We can meet after work.",
+   "hi": "हम कर सकते हैं",
+   "pa": "ਅਸੀਂ ਕਰ ਸਕਦੇ ਹਾਂ (asin kar sakde haan)",
+   "say": "गालिम | GA-lim",
+   "anchor": "galiu (I can) → galim (we can). The -m is mes (we): 'Galim!' = 'Hum kar sakte hain!'",
+   "root": "",
+   "phraseLt": "Galim eiti?",
+   "phraseEn": "Can we go?",
+   "grammar": "galėti (to be able) — 'we can', short form of galime",
+   "type": "verb",
+   "priority": "Core",
+   "day": 20,
+   "rank": 505,
+   "tip": "Galim = galime. Lithuanians often drop the final -e when speaking.",
+   "order": 478
   },
   {
    "id": 485,
@@ -9538,7 +9598,7 @@
    "day": 20,
    "rank": 485,
    "tip": "Toks pat / tokį patį = the same kind.",
-   "order": 476
+   "order": 479
   },
   {
    "id": 486,
@@ -9558,7 +9618,7 @@
    "day": 20,
    "rank": 486,
    "tip": "",
-   "order": 477
+   "order": 480
   },
   {
    "id": 487,
@@ -9578,7 +9638,7 @@
    "day": 20,
    "rank": 487,
    "tip": "Jokių problemų! = No problem!",
-   "order": 478
+   "order": 481
   },
   {
    "id": 488,
@@ -9598,7 +9658,7 @@
    "day": 20,
    "rank": 488,
    "tip": "Namie = namuose (at home), more casual.",
-   "order": 479
+   "order": 482
   },
   {
    "id": 490,
@@ -9618,7 +9678,7 @@
    "day": 20,
    "rank": 490,
    "tip": "Gera mintis! = Good idea!",
-   "order": 480
+   "order": 483
   },
   {
    "id": 491,
@@ -9638,7 +9698,7 @@
    "day": 20,
    "rank": 491,
    "tip": "Radai? = Did you find it?",
-   "order": 481
+   "order": 484
   },
   {
    "id": 492,
@@ -9658,7 +9718,7 @@
    "day": 20,
    "rank": 492,
    "tip": "",
-   "order": 482
+   "order": 485
   },
   {
    "id": 493,
@@ -9678,7 +9738,7 @@
    "day": 20,
    "rank": 493,
    "tip": "Plural is irregular: žmonės (people).",
-   "order": 483
+   "order": 486
   },
   {
    "id": 494,
@@ -9698,7 +9758,7 @@
    "day": 20,
    "rank": 494,
    "tip": "Baigta = done/finished.",
-   "order": 484
+   "order": 487
   },
   {
    "id": 495,
@@ -9718,7 +9778,7 @@
    "day": 20,
    "rank": 495,
    "tip": "Double negative: Niekur neisiu.",
-   "order": 485
+   "order": 488
   },
   {
    "id": 497,
@@ -9738,7 +9798,7 @@
    "day": 20,
    "rank": 497,
    "tip": "Exclamation: Dieve mano! = Oh my God!",
-   "order": 486
+   "order": 489
   },
   {
    "id": 498,
@@ -9758,7 +9818,7 @@
    "day": 20,
    "rank": 498,
    "tip": "Laisva vieta = free seat.",
-   "order": 487
+   "order": 490
   },
   {
    "id": 499,
@@ -9778,7 +9838,7 @@
    "day": 20,
    "rank": 499,
    "tip": "Mano vaikinas = my boyfriend.",
-   "order": 488
+   "order": 491
   },
   {
    "id": 500,
@@ -9798,7 +9858,107 @@
    "day": 20,
    "rank": 500,
    "tip": "Atėjo laikas = the time has come.",
-   "order": 489
+   "order": 492
+  },
+  {
+   "id": 504,
+   "lt": "pasakyt",
+   "en": "to say / to tell (casual spoken form)",
+   "exampleEn": "I want to tell you something.",
+   "hi": "कहना / बताना",
+   "pa": "ਦੱਸਣਾ / ਕਹਿਣਾ (dassna / kehna)",
+   "say": "पसकीत | pa-sa-KEET",
+   "anchor": "Same as pasakyti with the last -i dropped — like 'going to' becoming 'gonna'. You'll hear this form more than the full one.",
+   "root": "",
+   "phraseLt": "Noriu tau kai ką pasakyt.",
+   "phraseEn": "I want to tell you something.",
+   "grammar": "pasakyti (to say, tell) — spoken short form, final -i dropped",
+   "type": "verb",
+   "priority": "Useful",
+   "day": 20,
+   "rank": 504,
+   "tip": "Write pasakyti; say pasakyt. Both are fine.",
+   "order": 493
+  },
+  {
+   "id": 506,
+   "lt": "eikš",
+   "en": "come here! (informal, to one person)",
+   "exampleEn": "Come here and look at this!",
+   "hi": "इधर आओ!",
+   "pa": "ਇੱਧਰ ਆ! (iddhar aa!)",
+   "say": "एइक्श | AYKSH",
+   "anchor": "Sounds like 'ek sec!' — waving a friend over: 'Ek sec, idhar aa!' Same family as eik (go!).",
+   "root": "Sanskrit इ (i, to go) / एति (eti, goes) — true cognate (via eiti)",
+   "phraseLt": "Eikš čia!",
+   "phraseEn": "Come here!",
+   "grammar": "eiti (to go) — informal command 'come here'",
+   "type": "verb",
+   "priority": "Useful",
+   "day": 20,
+   "rank": 506,
+   "tip": "Friendly and informal, for kids, pets and friends. Polite: Ateikite čia.",
+   "order": 494
+  },
+  {
+   "id": 507,
+   "lt": "graži",
+   "en": "beautiful / pretty (feminine)",
+   "exampleEn": "She is very beautiful.",
+   "hi": "सुंदर / ख़ूबसूरत",
+   "pa": "ਸੋਹਣੀ (sohni)",
+   "say": "ग्रझ़ि | gra-ZHI",
+   "anchor": "Sounds like Italian 'grazie' — saying thanks to someone beautiful. Graži = sohni. Vilnius old town in snow: graži!",
+   "root": "",
+   "phraseLt": "Tu labai graži.",
+   "phraseEn": "You are very beautiful.",
+   "grammar": "gražus (beautiful) — feminine form",
+   "type": "adjective",
+   "priority": "Useful",
+   "day": 20,
+   "rank": 507,
+   "tip": "Gražus (m), graži (f): gražus miestas, graži diena.",
+   "order": 495
+  },
+  {
+   "id": 508,
+   "lt": "namus",
+   "en": "home / house (as destination or object)",
+   "exampleEn": "We cleaned the house today.",
+   "hi": "घर (को)",
+   "pa": "ਘਰ ਨੂੰ (ghar nu)",
+   "say": "नमुस | na-MUS",
+   "anchor": "Same family as namo (going home) and namie (at home): na-MUS = ghar wapas.",
+   "root": "",
+   "phraseLt": "Grįžtu į namus.",
+   "phraseEn": "I'm going back home.",
+   "grammar": "namai (home) — object form: 'to home / the house'",
+   "type": "noun",
+   "priority": "Useful",
+   "day": 20,
+   "rank": 508,
+   "tip": "Namai is always plural: mano namai = my home.",
+   "order": 496
+  },
+  {
+   "id": 510,
+   "lt": "gyvas",
+   "en": "alive / living",
+   "exampleEn": "The fish is still alive.",
+   "hi": "ज़िंदा / जीवित",
+   "pa": "ਜਿਉਂਦਾ (jeonda)",
+   "say": "गीवस | GEE-vas",
+   "anchor": "gyvas = Sanskrit जीव (jīva) — the same word! jeev, jeevan → gyvas, gyvenimas (life). Jeeta-jaagta = gyvas.",
+   "root": "Sanskrit जीव (jīva, alive) — true cognate",
+   "phraseLt": "Jis gyvas!",
+   "phraseEn": "He's alive!",
+   "grammar": "base form (masculine); feminine gyva",
+   "type": "adjective",
+   "priority": "Useful",
+   "day": 20,
+   "rank": 510,
+   "tip": "gyventi = to live: Aš gyvenu Vilniuje (I live in Vilnius).",
+   "order": 497
   },
   {
    "id": 496,
@@ -9818,7 +9978,27 @@
    "day": 20,
    "rank": 496,
    "tip": "Real life is euros: dešimt eurų.",
-   "order": 490
+   "order": 498
+  },
+  {
+   "id": 502,
+   "lt": "nužudyti",
+   "en": "to kill / to murder",
+   "exampleEn": "In the film, they want to kill him.",
+   "hi": "मार डालना / हत्या करना",
+   "pa": "ਮਾਰ ਦੇਣਾ (maar dena)",
+   "say": "नुझ़ुदीति | nu-zhu-DEE-ti",
+   "anchor": "Pure film word (the list comes from subtitles). The villain's line: 'Zinda nahi chhodunga!' = 'Aš tave nužudysiu!'",
+   "root": "",
+   "phraseLt": "Jis nori mane nužudyti!",
+   "phraseEn": "He wants to kill me!",
+   "grammar": "base form (to kill): nu- + žudyti",
+   "type": "verb",
+   "priority": "Recognise",
+   "day": 20,
+   "rank": 502,
+   "tip": "Mostly heard in films and news. nužudė = killed (past).",
+   "order": 499
   }
  ],
  "pronunciationKey": [

@@ -75,7 +75,7 @@ class StudyEngineTest {
     @Test
     fun levelsReportTwentyLevelsWithCorrectLessons() {
         val e = engine()
-        assertEquals(491, e.words.size)
+        assertEquals(500, e.words.size)
         val levels = e.levels()
         assertEquals(20, levels.size)
         assertEquals((1..20).toList(), levels.map { it.level })
@@ -90,7 +90,7 @@ class StudyEngineTest {
             val ids = lv.lessons.flatMap { it.words }.map { it.order }
             assertEquals(ids.sorted(), ids)
         }
-        assertEquals(491, levels.sumOf { l -> l.lessons.sumOf { it.words.size } })
+        assertEquals(500, levels.sumOf { l -> l.lessons.sumOf { it.words.size } })
         // Fresh: only Level 1 Lesson 1 is open.
         assertTrue(levels[0].unlocked)
         assertTrue(levels.drop(1).none { it.unlocked })

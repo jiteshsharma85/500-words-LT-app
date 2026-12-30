@@ -1,6 +1,6 @@
 # Žodžiai — Lithuanian flashcards
 
-A free Android flashcard app for learning the 491 most common spoken Lithuanian words, built for Hindi, Punjabi and English speakers.
+A free Android flashcard app for learning the 500 most common spoken Lithuanian words, built for Hindi, Punjabi and English speakers.
 
 ## Download
 Get the latest APK from the [Releases page](https://github.com/jiteshsharma85/500-words-LT-app/releases/latest), open it on your Android phone (Android 8.0+) and tap Install.

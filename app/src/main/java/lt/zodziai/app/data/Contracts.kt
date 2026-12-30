@@ -5,7 +5,7 @@ package lt.zodziai.app.data
  * Do not change signatures without updating both sides.
  *
  * Content structure (from the user's Excel sheet, assets/words.json):
- *  - 491 words (rows marked "Skip" removed), already sorted by `order`
+ *  - 500 words, already sorted by `order`
  *    = sheet Day, then priority (Core > Useful > Recognise), then frequency rank.
  *  - LEVEL  = sheet "Day" (1..20, ~25 words each).
  *  - LESSON = a subsection of a level: 5 consecutive words (the daily goal unit).

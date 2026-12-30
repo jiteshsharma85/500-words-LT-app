@@ -349,7 +349,7 @@ private fun HowItWorksCard() {
         HowItem("1", "Active recall", "Try to remember before you flip. The effort of pulling a word out of memory is what makes it stick — hints are fine, but try first!")
         HowItem("2", "Spaced repetition", "Each word comes back just before you'd forget it: minutes, then days, then weeks. Words you find easy fade into the background; tricky ones return more often.")
         HowItem("3", "Rate honestly", "Again = forgot · Hard = got it with effort · Good = remembered · Easy = instant. Honest ratings give you the shortest study time.")
-        HowItem("4", "5 words a day", "Small daily lessons beat long weekend sessions. Keep your streak and in about 100 days you'll know the 491 most useful Lithuanian words.")
+        HowItem("4", "5 words a day", "Small daily lessons beat long weekend sessions. Keep your streak and in about 100 days you'll know the 500 most useful Lithuanian words.")
     }
 }
 

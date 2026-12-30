@@ -16,3 +16,7 @@ captures/
 *.keystore
 *.apk
 *.aab
+
+# Python
+.venv/
+__pycache__/
