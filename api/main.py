@@ -20,3 +20,10 @@ def get_word(word_id: int):
         if words[i]["id"] == word_id:
             return words[i]
     raise HTTPException(status_code=404, detail="Word not found")
+
+@app.get("/words")
+def all_word():
+    list_lt = []
+    for i in range(len(words)):
+        list_lt.append(words[i]["lt"])
+    return list_lt

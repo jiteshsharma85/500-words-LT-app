@@ -16,7 +16,7 @@ package lt.zodziai.app.data
  */
 
 data class Word(
-    val id: Int,            // = frequency rank, unique
+    val id: Int,            // unique, 1..500; equals the frequency rank except for the 9 replacement words
     val lt: String,         // Lithuanian word
     val en: String,         // English meaning
     val exampleEn: String,  // English example sentence
