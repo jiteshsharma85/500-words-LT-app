@@ -11,3 +11,10 @@ primary_region = "fra"
 [[vm]]
   size = "shared-cpu-1x"
   memory = "256mb"
+
+[env]
+  DB_PATH = "/data/progress.db"
+
+[mounts]
+  source = "progress_data"
+  destination = "/data"

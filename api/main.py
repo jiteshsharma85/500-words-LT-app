@@ -1,4 +1,5 @@
 import json
+from database import get_progress, save_progress
 from fastapi import FastAPI, HTTPException
 
 with open("words.json", encoding="utf-8") as file:
@@ -27,3 +28,15 @@ def all_word():
     for i in range(len(words)):
         list_lt.append(words[i]["lt"])
     return list_lt
+
+@app.get("/progress")
+def show_progress():
+    return get_progress()
+
+@app.post("/progress")
+def add_progress(word_id: int, rating: str):
+    get_word(word_id)
+    if rating not in ["again", "hard", "good", "easy"]:
+        raise HTTPException(status_code=400, detail="Invalid rating")
+    save_progress(word_id, rating)
+    return "saved"
