@@ -1,6 +1,9 @@
 import json
-from database import get_progress, save_progress
+import secrets
+from database import get_progress, save_progress, save_user, get_user, save_token
+from passwords import hasher
 from fastapi import FastAPI, HTTPException
+from pydantic import BaseModel
 
 with open("words.json", encoding="utf-8") as file:
     data = json.load(file)
@@ -40,3 +43,26 @@ def add_progress(word_id: int, rating: str):
         raise HTTPException(status_code=400, detail="Invalid rating")
     save_progress(word_id, rating)
     return "saved"
+
+class NewUser(BaseModel):
+    username: str
+    password: str
+
+@app.post("/signup")
+def signup(user: NewUser):
+    if get_user(user.username) is not None:
+        raise HTTPException(status_code=400, detail="User name is already taken")
+    if len(user.password) < 8:
+        raise HTTPException(status_code=400, detail="Password should be at least 8 characters long")
+    scrambled = hasher.hash(user.password)
+    save_user(user.username, scrambled)
+    return "user created"
+
+@app.post("/login")
+def login(user: NewUser):
+    row = get_user(user.username)
+    if row is None or not hasher.verify(user.password, row[2]):
+        raise HTTPException(status_code=401, detail="Wrong username or password")
+    token = secrets.token_hex(32)
+    save_token(token, row[0])
+    return token
